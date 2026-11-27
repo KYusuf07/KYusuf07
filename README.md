@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Yusuf&fontSize=68&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=DevOps%20%26%20Cloud%20Engineer&descSize=24&descAlignY=60" width="100%" alt="header" />
+<img src="banner.svg" width="100%" alt="Yusuf, DevOps &amp; Cloud Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Automating+infrastructure+%26+deployments;Linux+%C2%B7+Shell+%C2%B7+Ansible+%C2%B7+AWS;Build+%E2%80%A2+Automate+%E2%80%A2+Deploy+%E2%80%A2+Scale" alt="typing" />
 
@@ -211,6 +211,6 @@ Open to **DevOps / Cloud Engineer roles**, project collaborations and technical 
 
 <i>Build • Automate • Deploy • Scale</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+<img src="footer.svg" width="100%" alt="Build, Automate, Deploy, Scale" />
 
 </div>
