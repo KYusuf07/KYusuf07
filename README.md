@@ -1,4 +1,4 @@
-<h1 align="center">Yusuf</h1>
+<h1 align="center">Hey Everyone 👋, I'm Yusuf</h1>
 <h3 align="center">DevOps & Cloud Engineer</h3>
 <p align="center"><i>Infrastructure Automation · Deployment Pipelines · Configuration Management · Cloud (AWS)</i></p>
 
