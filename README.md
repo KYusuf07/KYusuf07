@@ -1,12 +1,11 @@
-<h1 align="center">Hey Everyone 👋, I'm Yusuf</h1>
+<h1 align="center">Yusuf</h1>
 <h3 align="center">DevOps & Cloud Engineer</h3>
 <p align="center"><i>Infrastructure Automation · Deployment Pipelines · Configuration Management · Cloud (AWS)</i></p>
 
 <p align="center">
-  <a href="mailto:kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/KYusuf07?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
 </p>
 
 ---
@@ -99,4 +98,4 @@ Reusable scripts with functions, logging, validation and error handling.
 
 Open to **DevOps / Cloud Engineer roles**, project collaborations and technical discussions on automation, infrastructure and deployment practices.
 
-📧 **kyusufknl@gmail.com** · 💼 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN-ID)
+📧 [kyusufknl@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/yusufk7/)
