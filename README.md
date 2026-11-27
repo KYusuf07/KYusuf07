@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<h1>Hey Everyone 👋, I'm Yusuf</h1>
+<h1>Yusuf</h1>
 <h3>DevOps &amp; Cloud Engineer</h3>
 <p><sub><b>INFRASTRUCTURE AUTOMATION &nbsp;•&nbsp; LINUX &nbsp;•&nbsp; ANSIBLE &nbsp;•&nbsp; AWS</b></sub></p>
 
@@ -40,13 +40,13 @@ DevOps & Cloud Engineer who designs and automates **repeatable infrastructure an
   </tr>
   <tr>
     <td><b>⚙️ Automation</b></td>
-    <td>Shell · Ansible</td>
+    <td>Shell · Ansible · Terraform</td>
     <td><b>🐧 Platform</b></td>
     <td>Linux</td>
   </tr>
   <tr>
     <td><b>🌱 Building</b></td>
-    <td>Docker · Kubernetes · Terraform</td>
+    <td>Docker · Kubernetes</td>
     <td><b>🔁 CI/CD</b></td>
     <td>Jenkins · GitHub Actions</td>
   </tr>
@@ -62,17 +62,17 @@ DevOps & Cloud Engineer who designs and automates **repeatable infrastructure an
 
 <br/>
 
-| Domain | Technologies | Level |
-|:--|:--|:--|
-| ☁️ **Cloud** | AWS: EC2, VPC, IAM, Route53 | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
-| ⚙️ **Config Management** | Ansible: playbooks, roles | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
-| 🐧 **OS & Scripting** | Linux administration, Bash, systemd | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
-| 🌐 **Web & Data Tier** | Nginx, MySQL | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
-| 🔀 **Version Control** | Git, GitHub | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
-| 📦 **Containers** | Docker, Kubernetes | ![](https://img.shields.io/badge/-In_Progress-f0883e?style=flat-square) |
-| 🏗️ **Infrastructure as Code** | Terraform | ![](https://img.shields.io/badge/-In_Progress-f0883e?style=flat-square) |
-| 🚦 **CI/CD** | Jenkins, GitHub Actions | ![](https://img.shields.io/badge/-In_Progress-f0883e?style=flat-square) |
-| 📈 **Monitoring** | Prometheus, Grafana | ![](https://img.shields.io/badge/-Planned-8b949e?style=flat-square) |
+| Domain | Technologies |
+|:--|:--|
+| ☁️ **Cloud** | AWS: EC2, VPC, IAM, Route53 |
+| ⚙️ **Config Management** | Ansible: playbooks, roles |
+| 🐧 **OS & Scripting** | Linux administration, Bash, systemd |
+| 🌐 **Web & Data Tier** | Nginx, MySQL |
+| 🔀 **Version Control** | Git, GitHub |
+| 📦 **Containers** | Docker, Kubernetes *(learning)* |
+| 🏗️ **Infrastructure as Code** | Terraform |
+| 🚦 **CI/CD** | Jenkins, GitHub Actions *(learning)* |
+| 📈 **Monitoring** | Prometheus, Grafana *(planned)* |
 
 ---
 
@@ -87,7 +87,7 @@ DevOps & Cloud Engineer who designs and automates **repeatable infrastructure an
 ├── Nginx and MySQL Setup
 ├── Docker and Containerization          (in progress)
 ├── Kubernetes and Orchestration         (in progress)
-├── Terraform and Infrastructure as Code (in progress)
+├── Terraform and Infrastructure as Code
 ├── Jenkins and GitHub Actions CI/CD     (in progress)
 └── Monitoring with Prometheus & Grafana (planned)
 ```
@@ -156,6 +156,17 @@ flowchart LR
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🏗️ <a href="https://github.com/KYusuf07?tab=repositories">Terraform</a></h3>
+      <b>Infrastructure as Code on AWS</b><br/><br/>
+      Provisioned cloud infrastructure with Terraform instead of manual console clicks, so environments can be created, changed and destroyed repeatably from code.<br/><br/>
+      <a href="https://github.com/KYusuf07?tab=repositories">View repository →</a><br/><br/>
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+      <img src="https://img.shields.io/badge/IaC-1f6feb?style=flat-square" />
+    </td>
+  </tr>
 </table>
 
 ---
@@ -182,7 +193,7 @@ flowchart LR
 
 ![Docker](https://img.shields.io/badge/Docker-In_Progress-f0883e?style=for-the-badge)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-In_Progress-f0883e?style=for-the-badge)
-![Terraform](https://img.shields.io/badge/Terraform-In_Progress-f0883e?style=for-the-badge)
+![Terraform](https://img.shields.io/badge/Terraform-✔_Done-2ea44f?style=for-the-badge)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-In_Progress-f0883e?style=for-the-badge)
 
 ![Monitoring](https://img.shields.io/badge/Prometheus_%26_Grafana-Planned-8b949e?style=for-the-badge)
