@@ -186,17 +186,17 @@ flowchart LR
 
 <div align="center">
 
-![Linux](https://img.shields.io/badge/Linux-✔_Done-2ea44f?style=for-the-badge)
-![Shell](https://img.shields.io/badge/Shell-✔_Done-2ea44f?style=for-the-badge)
-![Ansible](https://img.shields.io/badge/Ansible-✔_Done-2ea44f?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-✔_Done-2ea44f?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-![Docker](https://img.shields.io/badge/Docker-In_Progress-f0883e?style=for-the-badge)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-In_Progress-f0883e?style=for-the-badge)
-![Terraform](https://img.shields.io/badge/Terraform-✔_Done-2ea44f?style=for-the-badge)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-In_Progress-f0883e?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
-![Monitoring](https://img.shields.io/badge/Prometheus_%26_Grafana-Planned-8b949e?style=for-the-badge)
+![Prometheus & Grafana](https://img.shields.io/badge/Prometheus_%26_Grafana-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
 </div>
 
