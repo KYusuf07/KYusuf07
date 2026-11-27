@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<h1>Hey Everyone ,👋 I'm Yusuf</h1>
+<h1>Hey Everyone 👋, I'm Yusuf</h1>
 <h3>DevOps &amp; Cloud Engineer</h3>
 <p><sub><b>INFRASTRUCTURE AUTOMATION &nbsp;•&nbsp; LINUX &nbsp;•&nbsp; ANSIBLE &nbsp;•&nbsp; AWS</b></sub></p>
 
