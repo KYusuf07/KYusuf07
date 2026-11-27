@@ -42,6 +42,26 @@ My focus is simple: **fewer manual steps, consistent environments, faster and sa
 
 ---
 
+## `$ yusuf --focus-areas`
+
+I work with and build projects around:
+
+```
+├── Linux Administration and Shell Scripting
+├── Git and GitHub
+├── Ansible and Configuration Management
+├── AWS Cloud Infrastructure
+├── Multi-Tier and Microservice Deployments
+├── Nginx and MySQL Setup
+├── Docker and Containerization          (in progress)
+├── Kubernetes and Orchestration         (in progress)
+├── Terraform and Infrastructure as Code (in progress)
+├── Jenkins and GitHub Actions CI/CD     (in progress)
+└── Monitoring with Prometheus & Grafana (planned)
+```
+
+---
+
 ## 🚀 Selected Projects
 
 ### 🛒 Roboshop: Microservices Deployment Automation
