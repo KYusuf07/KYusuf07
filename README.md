@@ -1,132 +1,93 @@
-# Hey Everyone 👋, I'm Yusuf
-
-### DevOps & Cloud Engineer · Automation Enthusiast
-
-[![GitHub followers](https://img.shields.io/github/followers/KYusuf07?style=for-the-badge&logo=github&label=Followers)](https://github.com/KYusuf07)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yusuf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-ID)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
-[![Profile views](https://komarev.com/ghpvc/?username=KYusuf07&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/KYusuf07)
-
----
-
-<!-- Optional: add a banner image named banner.png to this repo and uncomment -->
-<!-- ![Banner](https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/banner.png) -->
+<h1 align="center">Yusuf</h1>
+<h3 align="center">DevOps & Cloud Engineer · Linux · Shell · Ansible · AWS</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Build+%E2%80%A2+Automate+%E2%80%A2+Deploy;Linux+%7C+Shell+%7C+Ansible+%7C+AWS;Learning+DevOps+by+building+real+projects" alt="Typing SVG" />
+  <a href="mailto:kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/KYusuf07?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-DevOps_%2F_Cloud_roles-2ea44f?style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 👤 Summary
 
-[![Name](https://img.shields.io/badge/Name-Yusuf-1f6feb?style=for-the-badge)](https://github.com/KYusuf07)
-[![Role](https://img.shields.io/badge/Role-DevOps_Learner-6f42c1?style=for-the-badge)](https://github.com/KYusuf07)
-[![Location](https://img.shields.io/badge/Location-India-ff9933?style=for-the-badge)](https://github.com/KYusuf07)
+DevOps and Cloud engineer with hands-on experience **automating server provisioning and application deployment on Linux**. I deploy multi-tier applications (Roboshop microservices, Expense 3-tier app) using **Shell scripting and Ansible**, and I am extending that into **Docker, Kubernetes, Terraform and CI/CD**.
 
-I am a passionate learner from **India** focused on **DevOps, Cloud and Automation**. I learn by building real projects: deploying microservices, writing shell scripts and automating server setup with Ansible.
-
-### Currently Working On
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Shell](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-
-- 👨‍💻 Projects: [github.com/KYusuf07](https://github.com/KYusuf07)
-- 💬 Ask me about **Linux, Shell Scripting, Ansible and deployment automation**
-- 🌱 Next on my roadmap: **Docker, Kubernetes, Terraform, Jenkins, CI/CD**
-- 📧 Email: kyusufknl@gmail.com
+I learn by building: every project in my repositories is something I deployed end to end and can explain.
 
 ---
 
-## `$ ls technologies/`
+## 🧰 Skills
 
-### Cloud, DevOps and Infrastructure
+| Area | Tools |
+|---|---|
+| **Operating System** | Linux administration, systemd, users/permissions, networking basics |
+| **Scripting & Automation** | Shell (Bash), Ansible (playbooks, roles) |
+| **Cloud** | AWS (EC2, VPC, IAM, Route53) |
+| **Version Control** | Git, GitHub |
+| **Web / DB** | Nginx, MySQL |
+| **Learning Now** | Docker, Kubernetes, Terraform, Jenkins, CI/CD |
 
-[![Cloud and DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,ansible,git,github,linux,bash&perline=10)](https://skillicons.dev)
-
-### Development and Tools
-
-[![Dev tools](https://skillicons.dev/icons?i=python,html,mysql,nginx,vscode,postman&perline=10)](https://skillicons.dev)
-
----
-
-## `$ cat projects.txt`
-
-```
-├── roboshop-v1        → Roboshop microservices deployment using shell scripts
-├── roboshop-v2        → Improved, better-structured version of Roboshop automation
-├── roboshop-project   → Complete Roboshop project setup
-├── expense-project    → 3-tier Expense application deployment
-├── ansible            → Ansible playbooks and roles for configuration management
-└── shell-scripting    → Shell scripting practice and automation scripts
-```
-
-| Project | Description | Tech |
-|---|---|---|
-| [roboshop-v1](https://github.com/KYusuf07/roboshop-v1) | Microservices deployment with shell scripts | `Shell` `Linux` |
-| [roboshop-v2](https://github.com/KYusuf07/roboshop-v2) | Improved automation and structure | `Shell` `Linux` |
-| [roboshop-project](https://github.com/KYusuf07/roboshop-project) | Full e-commerce project setup | `DevOps` `AWS` |
-| [expense-project](https://github.com/KYusuf07/expense-project) | 3-tier app: frontend, backend, database | `MySQL` `Nginx` |
-| [ansible](https://github.com/KYusuf07/ansible) | Configuration management | `Ansible` `YAML` |
-| [shell-scripting](https://github.com/KYusuf07/shell-scripting) | Scripts and practice | `Shell` |
-
----
-
-## `$ github --profile-summary`
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KYusuf07&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KYusuf07&layout=compact&theme=tokyonight&hide_border=true" />
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,bash,ansible,aws,git,github,nginx,mysql,docker,kubernetes,terraform,jenkins&perline=12" />
 </p>
 
 ---
 
-## `$ git streak`
+## 🚀 Featured Projects
+
+### 🛒 [Roboshop – Microservices Deployment](https://github.com/KYusuf07/roboshop-v2)
+Automated deployment of an e-commerce application made of multiple microservices (frontend, catalogue, cart, user, shipping, payment, databases).
+- Built `roboshop-v1` with shell scripts, then redesigned it in `roboshop-v2` for cleaner structure and reuse
+- Automated installation, configuration and service startup on Linux servers
+- **Tech:** `Shell` `Linux` `AWS` `Nginx` `MySQL`
+
+### 💸 [Expense – 3-Tier Application](https://github.com/KYusuf07/expense-project)
+Deployed a 3-tier application (frontend, backend, database) with automated setup.
+- Configured the web, application and database layers on separate servers
+- **Tech:** `Shell` `Nginx` `MySQL` `Linux`
+
+### ⚙️ [Ansible – Configuration Management](https://github.com/KYusuf07/ansible)
+Playbooks and roles to configure servers consistently and repeatably.
+- Replaced manual server setup with idempotent automation
+- **Tech:** `Ansible` `YAML`
+
+### 🐚 [Shell Scripting](https://github.com/KYusuf07/shell-scripting)
+Collection of scripts covering variables, conditions, loops, functions, logging and error handling.
+
+---
+
+## 🗺️ Learning Roadmap
+
+- [x] Linux fundamentals
+- [x] Shell scripting
+- [x] Ansible
+- [x] AWS basics
+- [ ] Docker
+- [ ] Kubernetes
+- [ ] Terraform
+- [ ] Jenkins / GitHub Actions (CI/CD)
+- [ ] Monitoring with Prometheus & Grafana
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=KYusuf07&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KYusuf07&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KYusuf07&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## `$ git log --graph --all`
+## 📫 Let's Connect
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KYusuf07&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
+I am looking for **entry-level DevOps / Cloud Engineer opportunities and internships**. If you have a role, a project or feedback for me, I would be happy to talk.
 
----
-
-## 🤝 Open to Collaborations
-
-![Projects](https://img.shields.io/badge/DevOps_Projects-Open-2ea44f?style=for-the-badge)
-![Internships](https://img.shields.io/badge/Internships-Open-2ea44f?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Learning_Together-Welcome-2ea44f?style=for-the-badge)
-
-- 🤝 DevOps project collaborations
-- 💼 Internship and entry-level DevOps opportunities
-- 🧭 Learning and knowledge sharing with the community
-
----
-
-## `$ connect --with-me`
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-ID)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
-
----
-
-### Learning DevOps by building real, hands-on projects.
-
-```
-Build • Automate • Deploy • Scale
-```
-
-**⭐ Follow [KYusuf07](https://github.com/KYusuf07) for DevOps projects**
-# KYusuf07
+📧 **kyusufknl@gmail.com** · 💼 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN-ID)
