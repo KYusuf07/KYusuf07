@@ -1,50 +1,80 @@
-<h1 align="center">Yusuf</h1>
-<h3 align="center">DevOps & Cloud Engineer</h3>
-<p align="center"><i>Infrastructure Automation · Deployment Pipelines · Configuration Management · Cloud (AWS)</i></p>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-<p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/KYusuf07?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Yusuf&fontSize=68&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=DevOps%20%26%20Cloud%20Engineer&descSize=24&descAlignY=60" width="100%" alt="header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Automating+infrastructure+%26+deployments;Linux+%C2%B7+Shell+%C2%B7+Ansible+%C2%B7+AWS;Build+%E2%80%A2+Automate+%E2%80%A2+Deploy+%E2%80%A2+Scale" alt="typing" />
+
+<br/>
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/KYusuf07?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Open_to-DevOps_%2F_Cloud_Roles-2ea44f?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Automation_%26_IaC-1f6feb?style=flat-square" />
+<img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=KYusuf07&label=Profile%20Views&color=0e75b6&style=flat-square" />
+
+</div>
+
+<br/>
+
+## 👤 &nbsp;Profile
+
+DevOps & Cloud Engineer who designs and automates **repeatable infrastructure and application deployments on Linux and AWS**. I replace manual server setup with **scripted, idempotent automation** using Shell and Ansible, and I deploy multi-tier and microservice applications end to end across web, application and database layers.
+
+> 🎯 **My goal:** fewer manual steps, consistent environments, faster and safer releases.
+
+<table>
+  <tr>
+    <td><b>🧭 Role</b></td>
+    <td>DevOps & Cloud Engineer</td>
+    <td><b>☁️ Cloud</b></td>
+    <td>AWS</td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Automation</b></td>
+    <td>Shell · Ansible</td>
+    <td><b>🐧 Platform</b></td>
+    <td>Linux</td>
+  </tr>
+  <tr>
+    <td><b>🌱 Building</b></td>
+    <td>Docker · Kubernetes · Terraform</td>
+    <td><b>🔁 CI/CD</b></td>
+    <td>Jenkins · GitHub Actions</td>
+  </tr>
+</table>
 
 ---
 
-## 👤 Profile
+## 🧰 &nbsp;Technical Skills
 
-DevOps & Cloud Engineer who designs and automates **repeatable infrastructure and application deployments on Linux and AWS**. I replace manual server setup with **scripted, idempotent automation** using Shell and Ansible, and I deploy multi-tier and microservice applications end to end: web, application and database layers.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=aws,linux,bash,ansible,terraform,docker,kubernetes,jenkins,git,github,nginx,mysql&perline=12" alt="skills" />
+</div>
 
-My focus is simple: **fewer manual steps, consistent environments, faster and safer releases.**
+<br/>
 
-**What I work on**
-- Automating provisioning, configuration and deployment of multi-tier and microservice applications
-- Configuration management with Ansible (playbooks and roles)
-- Linux server administration, service management and troubleshooting
-- Building toward containerised workloads and CI/CD: Docker, Kubernetes, Terraform, Jenkins
-
----
-
-## 🧰 Technical Skills
-
-| Domain | Technologies |
-|---|---|
-| **Cloud** | AWS: EC2, VPC, IAM, Route53 |
-| **Infrastructure as Code / Config Mgmt** | Ansible, Terraform *(expanding)* |
-| **CI/CD** | Jenkins, GitHub Actions *(expanding)* |
-| **Containers & Orchestration** | Docker, Kubernetes *(expanding)* |
-| **Scripting & OS** | Bash/Shell, Linux administration, systemd |
-| **Web & Data Tier** | Nginx, MySQL |
-| **Version Control** | Git, GitHub |
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,linux,bash,ansible,terraform,docker,kubernetes,jenkins,git,github,nginx,mysql&perline=12" />
-</p>
+| Domain | Technologies | Level |
+|:--|:--|:--|
+| ☁️ **Cloud** | AWS: EC2, VPC, IAM, Route53 | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
+| ⚙️ **Config Management** | Ansible: playbooks, roles | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
+| 🐧 **OS & Scripting** | Linux administration, Bash, systemd | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
+| 🌐 **Web & Data Tier** | Nginx, MySQL | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
+| 🔀 **Version Control** | Git, GitHub | ![](https://img.shields.io/badge/-Working-2ea44f?style=flat-square) |
+| 📦 **Containers** | Docker, Kubernetes | ![](https://img.shields.io/badge/-In_Progress-f0883e?style=flat-square) |
+| 🏗️ **Infrastructure as Code** | Terraform | ![](https://img.shields.io/badge/-In_Progress-f0883e?style=flat-square) |
+| 🚦 **CI/CD** | Jenkins, GitHub Actions | ![](https://img.shields.io/badge/-In_Progress-f0883e?style=flat-square) |
+| 📈 **Monitoring** | Prometheus, Grafana | ![](https://img.shields.io/badge/-Planned-8b949e?style=flat-square) |
 
 ---
 
 ## `$ yusuf --focus-areas`
-
-I work with and build projects around:
 
 ```
 ├── Linux Administration and Shell Scripting
@@ -62,60 +92,125 @@ I work with and build projects around:
 
 ---
 
-## 🚀 Selected Projects
+## 🔄 &nbsp;How My Automation Flows
 
-### 🛒 Roboshop: Microservices Deployment Automation
-**[roboshop-v1](https://github.com/KYusuf07/roboshop-v1) → [roboshop-v2](https://github.com/KYusuf07/roboshop-v2) → [roboshop-project](https://github.com/KYusuf07/roboshop-project)**
-- **Problem:** Deploying an e-commerce application of many microservices and data stores by hand is slow and error-prone.
-- **Solution:** Automated installation, configuration and service startup for every component, then refactored the scripts into a cleaner, reusable structure.
-- **Stack:** `Shell` `Linux` `AWS` `Nginx` `MySQL`
-
-### 💸 [Expense: 3-Tier Application Deployment](https://github.com/KYusuf07/expense-project)
-- **Problem:** Consistently standing up separate web, application and database tiers.
-- **Solution:** Automated setup and configuration of each tier on dedicated servers.
-- **Stack:** `Shell` `Nginx` `MySQL` `Linux`
-
-### ⚙️ [Ansible: Configuration Management](https://github.com/KYusuf07/ansible)
-- **Problem:** Configuration drift and repetitive manual server setup.
-- **Solution:** Playbooks and roles that configure servers in a repeatable, idempotent way.
-- **Stack:** `Ansible` `YAML`
-
-### 🐚 [Shell Scripting Library](https://github.com/KYusuf07/shell-scripting)
-Reusable scripts with functions, logging, validation and error handling.
+```mermaid
+flowchart LR
+    A[💻 Code & Scripts<br/>Git / GitHub] --> B[⚙️ Automation<br/>Shell + Ansible]
+    B --> C[☁️ Linux Servers<br/>AWS EC2]
+    C --> D[🌐 Web Tier<br/>Nginx]
+    C --> E[🧩 App Tier<br/>Services]
+    C --> F[🗄️ Data Tier<br/>MySQL]
+    style A fill:#161b22,stroke:#58a6ff,color:#fff
+    style B fill:#161b22,stroke:#3fb950,color:#fff
+    style C fill:#161b22,stroke:#f0883e,color:#fff
+    style D fill:#161b22,stroke:#8b949e,color:#fff
+    style E fill:#161b22,stroke:#8b949e,color:#fff
+    style F fill:#161b22,stroke:#8b949e,color:#fff
+```
 
 ---
 
-## 🛠️ How I Work
+## 🚀 &nbsp;Selected Projects
 
-- **Automate first:** if I do it twice, I script it
-- **Idempotent and repeatable:** the same run gives the same result every time
-- **Document as I build:** every project has a clear README and run steps
-- **Keep learning in public:** all work is in this GitHub
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/KYusuf07/roboshop-v2">Roboshop</a></h3>
+      <b>Microservices Deployment Automation</b><br/><br/>
+      Automated installation, configuration and startup of every component of an e-commerce microservices application, then refactored into a cleaner, reusable structure.<br/><br/>
+      <a href="https://github.com/KYusuf07/roboshop-v1">v1</a> ·
+      <a href="https://github.com/KYusuf07/roboshop-v2">v2</a> ·
+      <a href="https://github.com/KYusuf07/roboshop-project">project</a><br/><br/>
+      <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>💸 <a href="https://github.com/KYusuf07/expense-project">Expense</a></h3>
+      <b>3-Tier Application Deployment</b><br/><br/>
+      Consistently stood up the frontend, backend and database tiers on dedicated servers with automated setup and configuration.<br/><br/>
+      <a href="https://github.com/KYusuf07/expense-project">View repository →</a><br/><br/><br/>
+      <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/KYusuf07/ansible">Ansible</a></h3>
+      <b>Configuration Management</b><br/><br/>
+      Playbooks and roles that configure servers in a repeatable, idempotent way, replacing manual setup and reducing configuration drift.<br/><br/>
+      <a href="https://github.com/KYusuf07/ansible">View repository →</a><br/><br/>
+      <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+      <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐚 <a href="https://github.com/KYusuf07/shell-scripting">Shell Scripting</a></h3>
+      <b>Reusable Script Library</b><br/><br/>
+      Scripts built around functions, logging, validation and error handling, the foundation of my deployment automation.<br/><br/>
+      <a href="https://github.com/KYusuf07/shell-scripting">View repository →</a><br/><br/><br/>
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🗺️ Technology Focus
+## 🛠️ &nbsp;How I Work
 
-| Current Strengths | Actively Building |
-|---|---|
-| Linux, Shell, Ansible, AWS | Docker, Kubernetes |
-| Multi-tier deployments | Terraform (IaC) |
-| Configuration management | CI/CD with Jenkins / GitHub Actions |
-| | Monitoring: Prometheus & Grafana |
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KYusuf07&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KYusuf07&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+| | Principle | In practice |
+|:-:|:--|:--|
+| ⚡ | **Automate first** | If I do it twice, I script it |
+| 🔁 | **Idempotent & repeatable** | The same run gives the same result every time |
+| 📝 | **Documented** | Clear README and run steps for each project |
+| 🌍 | **Open work** | Everything lives in this GitHub, ready to review |
 
 ---
 
-## 📫 Let's Connect
+## 🗺️ &nbsp;Roadmap
+
+<div align="center">
+
+![Linux](https://img.shields.io/badge/Linux-✔_Done-2ea44f?style=for-the-badge)
+![Shell](https://img.shields.io/badge/Shell-✔_Done-2ea44f?style=for-the-badge)
+![Ansible](https://img.shields.io/badge/Ansible-✔_Done-2ea44f?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-✔_Done-2ea44f?style=for-the-badge)
+
+![Docker](https://img.shields.io/badge/Docker-In_Progress-f0883e?style=for-the-badge)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-In_Progress-f0883e?style=for-the-badge)
+![Terraform](https://img.shields.io/badge/Terraform-In_Progress-f0883e?style=for-the-badge)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-In_Progress-f0883e?style=for-the-badge)
+
+![Monitoring](https://img.shields.io/badge/Prometheus_%26_Grafana-Planned-8b949e?style=for-the-badge)
+
+</div>
+
+---
+
+## 📊 &nbsp;GitHub Activity
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KYusuf07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KYusuf07&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+## 📫 &nbsp;Let's Connect
 
 Open to **DevOps / Cloud Engineer roles**, project collaborations and technical discussions on automation, infrastructure and deployment practices.
 
-📧 [kyusufknl@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/yusufk7/)
+<div align="center">
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/kyusufknl@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<br/><br/>
+
+<i>Build • Automate • Deploy • Scale</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+
+</div>
