@@ -1,7 +1,9 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Yusuf, DevOps &amp; Cloud Engineer" />
+<h1>Yusuf</h1>
+<h3>DevOps &amp; Cloud Engineer</h3>
+<p><sub><b>INFRASTRUCTURE AUTOMATION &nbsp;•&nbsp; LINUX &nbsp;•&nbsp; ANSIBLE &nbsp;•&nbsp; AWS</b></sub></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Automating+infrastructure+%26+deployments;Linux+%C2%B7+Shell+%C2%B7+Ansible+%C2%B7+AWS;Build+%E2%80%A2+Automate+%E2%80%A2+Deploy+%E2%80%A2+Scale" alt="typing" />
 
@@ -209,8 +211,6 @@ Open to **DevOps / Cloud Engineer roles**, project collaborations and technical 
 
 <br/><br/>
 
-<i>Build • Automate • Deploy • Scale</i>
-
-<img src="footer.svg" width="100%" alt="Build, Automate, Deploy, Scale" />
+<sub><b>BUILD &nbsp;•&nbsp; AUTOMATE &nbsp;•&nbsp; DEPLOY &nbsp;•&nbsp; SCALE</b></sub>
 
 </div>
