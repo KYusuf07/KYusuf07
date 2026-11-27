@@ -1,5 +1,6 @@
 <h1 align="center">Yusuf</h1>
-<h3 align="center">DevOps & Cloud Engineer · Linux · Shell · Ansible · AWS</h3>
+<h3 align="center">DevOps & Cloud Engineer</h3>
+<p align="center"><i>Infrastructure Automation · Deployment Pipelines · Configuration Management · Cloud (AWS)</i></p>
 
 <p align="center">
   <a href="mailto:kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -8,72 +9,80 @@
   <a href="YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open_to-DevOps_%2F_Cloud_roles-2ea44f?style=flat-square" />
-  <img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square" />
-</p>
+---
+
+## 👤 Profile
+
+DevOps & Cloud Engineer who designs and automates **repeatable infrastructure and application deployments on Linux and AWS**. I replace manual server setup with **scripted, idempotent automation** using Shell and Ansible, and I deploy multi-tier and microservice applications end to end: web, application and database layers.
+
+My focus is simple: **fewer manual steps, consistent environments, faster and safer releases.**
+
+**What I work on**
+- Automating provisioning, configuration and deployment of multi-tier and microservice applications
+- Configuration management with Ansible (playbooks and roles)
+- Linux server administration, service management and troubleshooting
+- Building toward containerised workloads and CI/CD: Docker, Kubernetes, Terraform, Jenkins
 
 ---
 
-## 👤 Summary
+## 🧰 Technical Skills
 
-DevOps and Cloud engineer with hands-on experience **automating server provisioning and application deployment on Linux**. I deploy multi-tier applications (Roboshop microservices, Expense 3-tier app) using **Shell scripting and Ansible**, and I am extending that into **Docker, Kubernetes, Terraform and CI/CD**.
-
-I learn by building: every project in my repositories is something I deployed end to end and can explain.
-
----
-
-## 🧰 Skills
-
-| Area | Tools |
+| Domain | Technologies |
 |---|---|
-| **Operating System** | Linux administration, systemd, users/permissions, networking basics |
-| **Scripting & Automation** | Shell (Bash), Ansible (playbooks, roles) |
-| **Cloud** | AWS (EC2, VPC, IAM, Route53) |
+| **Cloud** | AWS: EC2, VPC, IAM, Route53 |
+| **Infrastructure as Code / Config Mgmt** | Ansible, Terraform *(expanding)* |
+| **CI/CD** | Jenkins, GitHub Actions *(expanding)* |
+| **Containers & Orchestration** | Docker, Kubernetes *(expanding)* |
+| **Scripting & OS** | Bash/Shell, Linux administration, systemd |
+| **Web & Data Tier** | Nginx, MySQL |
 | **Version Control** | Git, GitHub |
-| **Web / DB** | Nginx, MySQL |
-| **Learning Now** | Docker, Kubernetes, Terraform, Jenkins, CI/CD |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,ansible,aws,git,github,nginx,mysql,docker,kubernetes,terraform,jenkins&perline=12" />
+  <img src="https://skillicons.dev/icons?i=aws,linux,bash,ansible,terraform,docker,kubernetes,jenkins,git,github,nginx,mysql&perline=12" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Selected Projects
 
-### 🛒 [Roboshop – Microservices Deployment](https://github.com/KYusuf07/roboshop-v2)
-Automated deployment of an e-commerce application made of multiple microservices (frontend, catalogue, cart, user, shipping, payment, databases).
-- Built `roboshop-v1` with shell scripts, then redesigned it in `roboshop-v2` for cleaner structure and reuse
-- Automated installation, configuration and service startup on Linux servers
-- **Tech:** `Shell` `Linux` `AWS` `Nginx` `MySQL`
+### 🛒 Roboshop: Microservices Deployment Automation
+**[roboshop-v1](https://github.com/KYusuf07/roboshop-v1) → [roboshop-v2](https://github.com/KYusuf07/roboshop-v2) → [roboshop-project](https://github.com/KYusuf07/roboshop-project)**
+- **Problem:** Deploying an e-commerce application of many microservices and data stores by hand is slow and error-prone.
+- **Solution:** Automated installation, configuration and service startup for every component, then refactored the scripts into a cleaner, reusable structure.
+- **Stack:** `Shell` `Linux` `AWS` `Nginx` `MySQL`
 
-### 💸 [Expense – 3-Tier Application](https://github.com/KYusuf07/expense-project)
-Deployed a 3-tier application (frontend, backend, database) with automated setup.
-- Configured the web, application and database layers on separate servers
-- **Tech:** `Shell` `Nginx` `MySQL` `Linux`
+### 💸 [Expense: 3-Tier Application Deployment](https://github.com/KYusuf07/expense-project)
+- **Problem:** Consistently standing up separate web, application and database tiers.
+- **Solution:** Automated setup and configuration of each tier on dedicated servers.
+- **Stack:** `Shell` `Nginx` `MySQL` `Linux`
 
-### ⚙️ [Ansible – Configuration Management](https://github.com/KYusuf07/ansible)
-Playbooks and roles to configure servers consistently and repeatably.
-- Replaced manual server setup with idempotent automation
-- **Tech:** `Ansible` `YAML`
+### ⚙️ [Ansible: Configuration Management](https://github.com/KYusuf07/ansible)
+- **Problem:** Configuration drift and repetitive manual server setup.
+- **Solution:** Playbooks and roles that configure servers in a repeatable, idempotent way.
+- **Stack:** `Ansible` `YAML`
 
-### 🐚 [Shell Scripting](https://github.com/KYusuf07/shell-scripting)
-Collection of scripts covering variables, conditions, loops, functions, logging and error handling.
+### 🐚 [Shell Scripting Library](https://github.com/KYusuf07/shell-scripting)
+Reusable scripts with functions, logging, validation and error handling.
 
 ---
 
-## 🗺️ Learning Roadmap
+## 🛠️ How I Work
 
-- [x] Linux fundamentals
-- [x] Shell scripting
-- [x] Ansible
-- [x] AWS basics
-- [ ] Docker
-- [ ] Kubernetes
-- [ ] Terraform
-- [ ] Jenkins / GitHub Actions (CI/CD)
-- [ ] Monitoring with Prometheus & Grafana
+- **Automate first:** if I do it twice, I script it
+- **Idempotent and repeatable:** the same run gives the same result every time
+- **Document as I build:** every project has a clear README and run steps
+- **Keep learning in public:** all work is in this GitHub
+
+---
+
+## 🗺️ Technology Focus
+
+| Current Strengths | Actively Building |
+|---|---|
+| Linux, Shell, Ansible, AWS | Docker, Kubernetes |
+| Multi-tier deployments | Terraform (IaC) |
+| Configuration management | CI/CD with Jenkins / GitHub Actions |
+| | Monitoring: Prometheus & Grafana |
 
 ---
 
@@ -88,6 +97,6 @@ Collection of scripts covering variables, conditions, loops, functions, logging 
 
 ## 📫 Let's Connect
 
-I am looking for **entry-level DevOps / Cloud Engineer opportunities and internships**. If you have a role, a project or feedback for me, I would be happy to talk.
+Open to **DevOps / Cloud Engineer roles**, project collaborations and technical discussions on automation, infrastructure and deployment practices.
 
 📧 **kyusufknl@gmail.com** · 💼 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN-ID)
