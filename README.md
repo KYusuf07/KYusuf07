@@ -1,6 +1,6 @@
 # Hey Everyone 👋, I'm Yusuf
 
-### Aspiring DevOps & Cloud Engineer · Automation Enthusiast
+### DevOps & Cloud Engineer · Automation Enthusiast
 
 [![GitHub followers](https://img.shields.io/github/followers/KYusuf07?style=for-the-badge&logo=github&label=Followers)](https://github.com/KYusuf07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yusuf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-ID)
@@ -40,7 +40,7 @@ I am a passionate learner from **India** focused on **DevOps, Cloud and Automati
 - 👨‍💻 Projects: [github.com/KYusuf07](https://github.com/KYusuf07)
 - 💬 Ask me about **Linux, Shell Scripting, Ansible and deployment automation**
 - 🌱 Next on my roadmap: **Docker, Kubernetes, Terraform, Jenkins, CI/CD**
-- 📧 Email: [YOUR-EMAIL@example.com](mailto:YOUR-EMAIL@example.com)
+- 📧 Email: kyusufknl@gmail.com
 
 ---
 
