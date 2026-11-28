@@ -27,7 +27,7 @@
 
 ## 👤 &nbsp;Profile
 
-DevOps & Cloud Engineer who designs and automates **repeatable infrastructure and application deployments on Linux and AWS**. I replace manual server setup with **scripted, idempotent automation** using Shell and Ansible, and I deploy multi-tier and microservice applications end to end across web, application and database layers.
+DevOps & Cloud Engineer who designs and automates **repeatable infrastructure and application deployments on Linux and AWS**, with a strong background in **enterprise application servers, monitoring & APM, API platforms and ITSM processes**. I replace manual server setup with **scripted, idempotent automation** using Shell and Ansible, and I deploy multi-tier and microservice applications end to end across web, application and database layers.
 
 > 🎯 **My goal:** fewer manual steps, consistent environments, faster and safer releases.
 
@@ -45,10 +45,10 @@ DevOps & Cloud Engineer who designs and automates **repeatable infrastructure an
     <td>Linux</td>
   </tr>
   <tr>
-    <td><b>🌱 Building</b></td>
+    <td><b>📦 Containers</b></td>
     <td>Docker · Kubernetes</td>
     <td><b>🔁 CI/CD</b></td>
-    <td>Jenkins · GitHub Actions</td>
+    <td>Jenkins · Git · GitHub</td>
   </tr>
 </table>
 
@@ -57,22 +57,21 @@ DevOps & Cloud Engineer who designs and automates **repeatable infrastructure an
 ## 🧰 &nbsp;Technical Skills
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,linux,bash,ansible,terraform,docker,kubernetes,jenkins,git,github,nginx,mysql&perline=12" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=aws,linux,bash,ansible,terraform,docker,kubernetes,jenkins,git,github,grafana,prometheus,nginx,mysql&perline=14" alt="skills" />
 </div>
 
 <br/>
 
 | Domain | Technologies |
 |:--|:--|
-| ☁️ **Cloud** | AWS: EC2, VPC, IAM, Route53 |
-| ⚙️ **Config Management** | Ansible: playbooks, roles |
-| 🐧 **OS & Scripting** | Linux administration, Bash, systemd |
-| 🌐 **Web & Data Tier** | Nginx, MySQL |
-| 🔀 **Version Control** | Git, GitHub |
-| 📦 **Containers** | Docker, Kubernetes *(learning)* |
-| 🏗️ **Infrastructure as Code** | Terraform |
-| 🚦 **CI/CD** | Jenkins, GitHub Actions *(learning)* |
-| 📈 **Monitoring** | Prometheus, Grafana *(planned)* |
+| 🖥️ **App & Web Servers** | JBoss EAP 6/7, Oracle WebLogic 12c/14c, IBM WebSphere, Apache Tomcat 8/9, Apache HTTP Server 2.4, IBM IHS, IIS, Nginx |
+| ☁️ **Cloud & DevOps** | AWS, Kubernetes (K8s), Ansible, Docker, Terraform, Git, GitHub, Jenkins |
+| 🔌 **API Platform** | Apigee Edge, Apigee X |
+| ⏱️ **Batch Monitoring** | Control-M |
+| 📈 **Monitoring & APM** | Dynatrace, Grafana, Prometheus, Zabbix, Logz.io, New Relic, HP SiteScope, SM9, A10 LB |
+| 🎫 **ITSM & Processes** | ServiceNow (Incident / Change / CMDB), Jira, ITIL v3/v4, Release Management, RCA |
+| 🗄️ **DB & Miscellaneous** | SQL DB, IBM DB2, MySQL, RHEL / CentOS, Windows Server, Shell Scripting |
+| 🤖 **AI Tools** | Amazon Quick Suite, Kiro, Google AI Studio, NotebookLM, n8n, DevOps Agent |
 
 ---
 
@@ -80,16 +79,17 @@ DevOps & Cloud Engineer who designs and automates **repeatable infrastructure an
 
 ```
 ├── Linux Administration and Shell Scripting
+├── Application & Web Servers (JBoss, WebLogic, WebSphere, Tomcat, IHS)
 ├── Git and GitHub
 ├── Ansible and Configuration Management
 ├── AWS Cloud Infrastructure
-├── Multi-Tier and Microservice Deployments
-├── Nginx and MySQL Setup
-├── Docker and Containerization          (in progress)
-├── Kubernetes and Orchestration         (in progress)
+├── Docker and Kubernetes
 ├── Terraform and Infrastructure as Code
-├── Jenkins and GitHub Actions CI/CD     (in progress)
-└── Monitoring with Prometheus & Grafana (planned)
+├── Jenkins CI/CD
+├── Monitoring & APM (Dynatrace, Grafana, Prometheus, New Relic)
+├── API Platform (Apigee Edge and Apigee X)
+├── ITSM and Release Management (ServiceNow, ITIL)
+└── AI Tools for DevOps (n8n, Kiro, NotebookLM)
 ```
 
 ---
