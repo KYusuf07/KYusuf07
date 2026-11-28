@@ -15,14 +15,9 @@
 <br/>
 
 <!-- ===================== HERO CARD ===================== -->
-<table>
+<table width="100%">
   <tr>
-    <td width="28%" align="center" valign="middle">
-      <a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/Connect_with_me-a3e635?style=for-the-badge&logo=linkedin&logoColor=black" alt="Connect with me" /></a>
-      <br/>
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-    </td>
-    <td width="72%" valign="top">
+    <td valign="top">
       <h2>Hi, I'm Yusuf 👋</h2>
       <p><b>DevOps &amp; Cloud Engineer · Infrastructure Automation</b></p>
       <p>
@@ -36,7 +31,13 @@
   </tr>
 </table>
 
-<table>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/Connect_with_me-a3e635?style=for-the-badge&logo=linkedin&logoColor=black" alt="Connect with me" /></a>
+  &nbsp;&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+</p>
+
+<table width="100%">
   <tr>
     <td width="50%" align="center">
       <b>📊 GitHub Stats</b><br/><br/>
