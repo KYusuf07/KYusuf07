@@ -1,29 +1,59 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<h1>Yusuf</h1>
-<h3>DevOps &amp; Cloud Engineer</h3>
-<p><sub><b>INFRASTRUCTURE AUTOMATION &nbsp;•&nbsp; LINUX &nbsp;•&nbsp; ANSIBLE &nbsp;•&nbsp; AWS</b></sub></p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Automating+infrastructure+%26+deployments;Linux+%C2%B7+Shell+%C2%B7+Ansible+%C2%B7+AWS;Build+%E2%80%A2+Automate+%E2%80%A2+Deploy+%E2%80%A2+Scale" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=A3E635&center=true&vCenter=true&width=700&lines=Automating+infrastructure+%26+deployments;Linux+%C2%B7+Shell+%C2%B7+Ansible+%C2%B7+AWS;Build+%E2%80%A2+Automate+%E2%80%A2+Deploy+%E2%80%A2+Scale" alt="typing" />
 
 <br/>
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/KYusuf07?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Open_to-DevOps_%2F_Cloud_Roles-2ea44f?style=flat-square" />
-<img src="https://img.shields.io/badge/Focus-Automation_%26_IaC-1f6feb?style=flat-square" />
-<img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square" />
-<img src="https://komarev.com/ghpvc/?username=KYusuf07&label=Profile%20Views&color=0e75b6&style=flat-square" />
+<img src="https://img.shields.io/badge/Open_to-DevOps_%2F_Cloud_Roles-a3e635?style=flat-square&labelColor=161b22" />
+<img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white&labelColor=161b22" />
+<img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square&labelColor=161b22" />
+<img src="https://komarev.com/ghpvc/?username=KYusuf07&label=Profile%20Views&color=a3e635&style=flat-square&labelColor=161b22" />
 
 </div>
 
 <br/>
+
+<!-- ===================== HERO CARD ===================== -->
+<table>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <img src="https://avatars.githubusercontent.com/KYusuf07?s=240" width="150" alt="Yusuf" />
+      <br/><br/>
+      <a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/Connect_with_me-a3e635?style=for-the-badge&logo=linkedin&logoColor=black" alt="Connect with me" /></a>
+      <br/>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+    </td>
+    <td width="72%" valign="top">
+      <h2>Hi, I'm Yusuf 👋</h2>
+      <p><b>DevOps &amp; Cloud Engineer · Infrastructure Automation</b></p>
+      <p>
+        ⚙️ &nbsp;Automating infrastructure &amp; deployments<br/>
+        ☁️ &nbsp;Working with AWS, Kubernetes, Docker &amp; Terraform<br/>
+        📈 &nbsp;Monitoring &amp; APM: Dynatrace, Grafana, Prometheus<br/>
+        🧪 &nbsp;Lifelong learner, turning manual work into code<br/>
+        🚀 &nbsp;Open to DevOps / Cloud Engineer roles
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>📊 GitHub Stats</b><br/><br/>
+      <img src="https://github-readme-stats.vercel.app/api?username=KYusuf07&show_icons=true&count_private=true&bg_color=0d1117&title_color=a3e635&text_color=c9d1d9&icon_color=a3e635&border_color=30363d&hide_title=true" alt="GitHub stats" />
+    </td>
+    <td width="50%" align="center">
+      <b>💻 Top Languages</b><br/><br/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KYusuf07&layout=compact&hide_title=true&bg_color=0d1117&text_color=c9d1d9&border_color=30363d" alt="Top languages" />
+    </td>
+  </tr>
+</table>
+
+<p align="center"><b><i>Let's build something amazing together!</i></b></p>
+
+---
 
 ## 👤 &nbsp;Profile
 
@@ -198,15 +228,6 @@ flowchart LR
 
 ![Prometheus & Grafana](https://img.shields.io/badge/Prometheus_%26_Grafana-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
-</div>
-
----
-
-## 📊 &nbsp;GitHub Activity
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KYusuf07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KYusuf07&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
