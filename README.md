@@ -18,8 +18,6 @@
 <table>
   <tr>
     <td width="28%" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/KYusuf07?s=240" width="150" alt="Yusuf" />
-      <br/><br/>
       <a href="https://www.linkedin.com/in/yusufk7/"><img src="https://img.shields.io/badge/Connect_with_me-a3e635?style=for-the-badge&logo=linkedin&logoColor=black" alt="Connect with me" /></a>
       <br/>
       <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kyusufknl@gmail.com"><img src="https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
