@@ -19,7 +19,7 @@
   <tr>
     <td valign="top">
       <h2>Hi, I'm Yusuf 👋</h2>
-      <p><b>DevOps &amp; Cloud Engineer · Infrastructure Automation</b></p>
+      <p><b>DevOps &amp; Cloud Engineer</b></p>
       <p>
         ⚙️ &nbsp;Automating infrastructure &amp; deployments<br/>
         ☁️ &nbsp;Working with AWS, Kubernetes, Docker &amp; Terraform<br/>
