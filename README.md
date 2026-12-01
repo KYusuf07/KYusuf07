@@ -19,7 +19,7 @@
   <tr>
     <td valign="top">
       <h2>Hi, I'm Yusuf 👋</h2>
-      <p><b>DevOps &amp; Cloud Engineer</b></p>
+      <p><b>DevOps &amp; Cloud Engineer.</b></p>
       <p>
         ⚙️ &nbsp;Automating infrastructure &amp; deployments<br/>
         ☁️ &nbsp;Working with AWS, Kubernetes, Docker &amp; Terraform<br/>
@@ -41,7 +41,7 @@
   <tr>
     <td width="50%" align="center">
       <b>📊 GitHub Stats</b><br/><br/>
-      <img src="https://github-readme-stats.vercel.app/api?username=KYusuf07&show_icons=true&count_private=true&bg_color=0d1117&title_color=a3e635&text_color=c9d1d9&icon_color=a3e635&border_color=30363d&hide_title=true" alt="GitHub stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KYusuf07&theme=github_dark" width="95%" alt="GitHub stats" />
     </td>
     <td width="50%" align="center">
       <b>💻 Top Languages</b><br/><br/>
