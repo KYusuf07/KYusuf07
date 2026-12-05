@@ -45,7 +45,7 @@
     </td>
     <td width="50%" align="center">
       <b>💻 Top Languages</b><br/><br/>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KYusuf07&layout=compact&hide_title=true&bg_color=0d1117&text_color=c9d1d9&border_color=30363d" alt="Top languages" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KYusuf07&theme=github_dark" width="95%" alt="Top languages" />
     </td>
   </tr>
 </table>
