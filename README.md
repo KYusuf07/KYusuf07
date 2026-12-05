@@ -41,11 +41,11 @@
   <tr>
     <td width="50%" align="center">
       <b>📊 GitHub Stats</b><br/><br/>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KYusuf07&theme=github_dark" width="95%" alt="GitHub stats" />
+      <img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/profile-summary-card-output/github_dark/3-stats.svg" width="95%" alt="GitHub stats" />
     </td>
     <td width="50%" align="center">
       <b>💻 Top Languages</b><br/><br/>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KYusuf07&theme=github_dark" width="95%" alt="Top languages" />
+      <img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="95%" alt="Top languages" />
     </td>
   </tr>
 </table>
