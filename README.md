@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Open_to-DevOps_%2F_Cloud_Roles-a3e635?style=flat-square&labelColor=30363d" />
+<img src="https://img.shields.io/badge/DevOps_%2F_Cloud_Roles-a3e635?style=flat-square&labelColor=30363d" />
 <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white&labelColor=30363d" />
 <img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square&labelColor=30363d" />
 <img src="https://komarev.com/ghpvc/?username=KYusuf07&label=Profile%20Views&color=2ea44f&style=flat-square" />
