@@ -2,13 +2,19 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "30 * * * *"     # every hour
   push:
     branches: [main]
-  workflow_dispatch:
+  repository_dispatch:       # lets other repos trigger an instant refresh
+    types: [update-cards]
+  workflow_dispatch:         # run it by hand from the Actions tab
 
 permissions:
   contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
 
 jobs:
   generate:
