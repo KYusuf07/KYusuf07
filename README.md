@@ -175,54 +175,29 @@ flowchart LR
 
 ## Live Activity
 
-<sub>This section refreshes itself automatically. New repos, new commits and deleted repos are picked up without any manual editing.</sub>
+<sub>This section refreshes itself every 30 minutes. New repositories, new commits and deleted repositories are picked up automatically, with no manual editing.</sub>
 
-<details open>
-<summary><b>💻 All languages &amp; file types I work with</b></summary>
+### At a Glance
 
-<br/>
+<!--START_SECTION:summary-->
+<!--END_SECTION:summary-->
+
+### Languages & File Types
 
 <!--START_SECTION:languages-->
 <!--END_SECTION:languages-->
 
 <sub>Counted from every file in my public repositories, so YAML, JSON, Dockerfiles and Terraform are included.</sub>
 
-</details>
-
-<details open>
-<summary><b>📦 Recently updated repositories</b></summary>
-
-<br/>
+### Repositories
 
 <!--START_SECTION:repos-->
-| Repository | Description | Language | Last push |
-|:--|:--|:--|:--|
-| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | — | 2026-12-10 |
-| [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | HCL | 2026-12-10 |
-| [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | JavaScript | 2026-12-10 |
-| [**docker**](https://github.com/KYusuf07/docker) | — | JavaScript | 2026-12-05 |
-| [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | Jinja | 2026-12-03 |
-| [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | — | HCL | 2026-12-02 |
-| [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | — | HCL | 2026-11-30 |
-| [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | — | HCL | 2026-11-20 |
 <!--END_SECTION:repos-->
 
-</details>
-
-<details open>
-<summary><b>🔨 Latest commits</b></summary>
-
-<br/>
+### Latest Commits
 
 <!--START_SECTION:activity-->
-- 🔨 **[k8s-resources](https://github.com/KYusuf07/k8s-resources)** — k8s · `2026-12-10`
-- 🔨 **[docker_instance](https://github.com/KYusuf07/docker_instance)** — docker · `2026-12-10`
-- 🔨 **[roboshop-docker](https://github.com/KYusuf07/roboshop-docker)** — AIOps · `2026-12-10`
-- 🔨 **[docker](https://github.com/KYusuf07/docker)** — AIOps · `2026-12-05`
-- 🔨 **[roboshop-ansible-v3](https://github.com/KYusuf07/roboshop-ansible-v3)** — AIOps · `2026-12-03`
 <!--END_SECTION:activity-->
-
-</details>
 
 ---
 
