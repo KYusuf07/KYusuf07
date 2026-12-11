@@ -2,7 +2,7 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "30 * * * *"     # every hour
+    - cron: "20,50 * * * *"  # every 30 minutes (:20 and :50)
   push:
     branches: [main]
   repository_dispatch:       # lets other repos trigger an instant refresh
