@@ -1,162 +1,48 @@
-#!/usr/bin/env python3
-"""Keeps the auto-updated sections of the profile README in sync with GitHub.
+name: Update Profile README
 
-Fills the blocks between these markers in README.md:
-    <!--START_SECTION:languages--> ... <!--END_SECTION:languages-->
-    <!--START_SECTION:repos-->     ... <!--END_SECTION:repos-->
-    <!--START_SECTION:activity-->  ... <!--END_SECTION:activity-->
-Uses only the Python standard library.
-"""
-import json, os, re, sys, urllib.request, urllib.error
-from collections import defaultdict
+on:
+  schedule:
+    - cron: "10,40 * * * *"  # every 30 minutes (:10 and :40)
+  push:
+    branches: [main]
+    paths-ignore:
+      - "profile-summary-card-output/**"
+  repository_dispatch:
+    types: [update-cards]    # optional: instant refresh from other repos
+  workflow_dispatch:
 
-USER = os.environ.get("GH_USER", "KYusuf07")
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
-README = os.environ.get("README_PATH", "README.md")
-MAX_REPOS = 8
-MAX_COMMITS = 5
-MAX_LANGS = 14
-BAR_WIDTH = 20
+permissions:
+  contents: write
 
-# File extension -> language. Counts YAML, JSON, Dockerfiles, etc., which
-# GitHub's own language card ignores.
-EXT = {
-    ".sh": "Shell", ".bash": "Shell",
-    ".tf": "HCL (Terraform)", ".tfvars": "HCL (Terraform)", ".hcl": "HCL (Terraform)",
-    ".yml": "YAML", ".yaml": "YAML",
-    ".j2": "Jinja", ".jinja": "Jinja", ".jinja2": "Jinja",
-    ".js": "JavaScript", ".mjs": "JavaScript", ".cjs": "JavaScript", ".jsx": "JavaScript",
-    ".ts": "TypeScript", ".tsx": "TypeScript",
-    ".py": "Python",
-    ".html": "HTML", ".htm": "HTML",
-    ".css": "CSS", ".scss": "CSS",
-    ".json": "JSON",
-    ".sql": "SQL",
-    ".go": "Go", ".java": "Java", ".groovy": "Groovy",
-    ".xml": "XML", ".toml": "TOML", ".ini": "INI",
-    ".dockerfile": "Dockerfile",
-}
-NAMES = {"dockerfile": "Dockerfile", "jenkinsfile": "Groovy", "makefile": "Makefile"}
-SKIP_DIRS = ("node_modules/", ".git/", "vendor/", "dist/", "build/", ".terraform/", "site-packages/")
-SKIP_FILES = ("package-lock.json", "yarn.lock", ".terraform.lock.hcl", "composer.lock")
+concurrency:
+  group: profile-main
+  cancel-in-progress: false
 
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
 
-def api(path):
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "profile-readme-updater",
-    }
-    if TOKEN:
-        headers["Authorization"] = f"Bearer {TOKEN}"
-    req = urllib.request.Request(f"https://api.github.com{path}", headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
+      - name: Refresh repositories and activity
+        run: python scripts/update_readme.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
 
-def clean(text, limit):
-    text = (text or "").replace("|", "/").replace("\n", " ").strip()
-    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
-
-
-def date_of(iso):
-    return (iso or "")[:10]
-
-
-def language_of(path):
-    low = path.lower()
-    if any(d in low for d in SKIP_DIRS) or low.rsplit("/", 1)[-1] in SKIP_FILES:
-        return None
-    name = low.rsplit("/", 1)[-1]
-    if name in NAMES:
-        return NAMES[name]
-    dot = name.rfind(".")
-    return EXT.get(name[dot:]) if dot != -1 else None
-
-
-def languages_block(repos):
-    size = defaultdict(int)
-    files = defaultdict(int)
-    for r in repos:
-        branch = r.get("default_branch") or "main"
-        try:
-            tree = api(f"/repos/{r['full_name']}/git/trees/{branch}?recursive=1")
-        except urllib.error.HTTPError:
-            continue  # empty repository or no access
-        for item in tree.get("tree", []):
-            if item.get("type") != "blob":
-                continue
-            lang = language_of(item["path"])
-            if lang:
-                size[lang] += item.get("size", 0) or 1
-                files[lang] += 1
-    total = sum(size.values())
-    if not total:
-        return "_No language data yet._"
-    rows = ["| Language | Share | Usage | Files |", "|:--|:--|:--|--:|"]
-    for lang, nbytes in sorted(size.items(), key=lambda kv: kv[1], reverse=True)[:MAX_LANGS]:
-        pct = nbytes * 100 / total
-        filled = max(1, round(pct / 100 * BAR_WIDTH))
-        bar = "█" * filled + "░" * (BAR_WIDTH - filled)
-        rows.append(f"| **{lang}** | `{bar}` | {pct:.1f}% | {files[lang]} |")
-    return "\n".join(rows)
-
-
-def replace_section(text, name, body):
-    pattern = re.compile(
-        rf"(<!--START_SECTION:{name}-->)(.*?)(<!--END_SECTION:{name}-->)", re.S
-    )
-    if not pattern.search(text):
-        print(f"Marker block '{name}' not found in {README}", file=sys.stderr)
-        return text
-    return pattern.sub(lambda m: f"{m.group(1)}\n{body}\n{m.group(3)}", text)
-
-
-def main():
-    repos = api(f"/users/{USER}/repos?per_page=100&sort=pushed&type=owner")
-    repos = [
-        r for r in repos
-        if not r["fork"] and not r["archived"] and r["name"].lower() != USER.lower()
-    ]
-    repos.sort(key=lambda r: r["pushed_at"] or "", reverse=True)
-    top = repos[:MAX_REPOS]
-
-    rows = ["| Repository | Description | Language | Last push |", "|:--|:--|:--|:--|"]
-    for r in top:
-        rows.append(
-            f"| [**{r['name']}**]({r['html_url']}) "
-            f"| {clean(r['description'], 70) or '—'} "
-            f"| {r['language'] or '—'} "
-            f"| {date_of(r['pushed_at'])} |"
-        )
-    repo_block = "\n".join(rows)
-
-    lines = []
-    for r in top[:MAX_COMMITS]:
-        try:
-            commits = api(f"/repos/{r['full_name']}/commits?per_page=1")
-        except urllib.error.HTTPError:
-            continue  # empty repository
-        if not commits:
-            continue
-        c = commits[0]
-        msg = clean(c["commit"]["message"].split("\n")[0], 72)
-        lines.append(
-            f"- 🔨 **[{r['name']}]({r['html_url']})** — {msg} · `{date_of(c['commit']['author']['date'])}`"
-        )
-    activity_block = "\n".join(lines) if lines else "_No recent commits yet._"
-
-    with open(README, encoding="utf-8") as f:
-        text = f.read()
-    new = replace_section(text, "languages", languages_block(repos))
-    new = replace_section(new, "repos", repo_block)
-    new = replace_section(new, "activity", activity_block)
-    if new != text:
-        with open(README, "w", encoding="utf-8") as f:
-            f.write(new)
-        print("README updated")
-    else:
-        print("No changes")
-
-
-if __name__ == "__main__":
-    main()
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: auto-update repositories and activity"
+            git pull --rebase
+            git push
+          fi
