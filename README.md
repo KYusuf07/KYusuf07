@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/DevOps_%2F_Cloud_Roles-a3e635?style=flat-square&labelColor=30363d" />
+<img src="https://img.shields.io/badge/Open_to-DevOps_%2F_Cloud_Roles-a3e635?style=flat-square&labelColor=30363d" />
 <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white&labelColor=30363d" />
 <img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square&labelColor=30363d" />
 <img src="https://komarev.com/ghpvc/?username=KYusuf07&label=Profile%20Views&color=2ea44f&style=flat-square" />
@@ -19,7 +19,7 @@
   <tr>
     <td valign="top">
       <h2>Hi, I'm Yusuf 👋</h2>
-      <p><b>DevOps, Cloud Engineer &amp; SRE.</b></p>
+      <p><b>DevOps, SRE &amp; Cloud Engineer.</b></p>
       <p>
         ⚙️ &nbsp;Automating infrastructure &amp; deployments<br/>
         ☁️ &nbsp;Working with AWS, Kubernetes, Docker &amp; Terraform<br/>
@@ -41,14 +41,22 @@
   <tr>
     <td width="50%" align="center">
       <b>📊 GitHub Stats</b><br/><br/>
-      <img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/profile-summary-card-output/github_dark/3-stats.svg" width="95%" alt="GitHub stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KYusuf07&theme=github_dark" width="95%" alt="GitHub stats" />
     </td>
     <td width="50%" align="center">
       <b>💻 Top Languages</b><br/><br/>
-      <img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="95%" alt="Top languages" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KYusuf07&theme=github_dark" width="95%" alt="Top languages" />
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KYusuf07/KYusuf07/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KYusuf07/KYusuf07/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
 <p align="center"><b><i>Let's build something amazing together!</i></b></p>
 
@@ -171,8 +179,8 @@ flowchart LR
     <td width="50%" valign="top">
       <h3>⚙️ <a href="https://github.com/KYusuf07/ansible">Ansible</a></h3>
       <b>Configuration Management</b><br/><br/>
-      Playbooks and roles that configure servers in a repeatable, idempotent way, replacing manual setup and reducing configuration drift.<br/><br/>
-      <a href="https://github.com/KYusuf07/ansible">View repository →</a><br/><br/>
+      Playbooks and roles that configure servers in a repeatable, idempotent way, including a full Ansible version of the Roboshop deployment, replacing manual setup and reducing configuration drift.<br/><br/>
+      <a href="https://github.com/KYusuf07/ansible">ansible</a> · <a href="https://github.com/KYusuf07/roboshop-ansible-v3">roboshop-ansible-v3</a><br/><br/>
       <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
       <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" />
     </td>
@@ -186,17 +194,42 @@ flowchart LR
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3>🏗️ <a href="https://github.com/KYusuf07?tab=repositories">Terraform</a></h3>
+    <td width="50%" valign="top">
+      <h3>🏗️ <a href="https://github.com/KYusuf07/roboshop-infra-dev">Terraform</a></h3>
       <b>Infrastructure as Code on AWS</b><br/><br/>
-      Provisioned cloud infrastructure with Terraform instead of manual console clicks, so environments can be created, changed and destroyed repeatably from code.<br/><br/>
-      <a href="https://github.com/KYusuf07?tab=repositories">View repository →</a><br/><br/>
+      Provisioned the Roboshop dev environment on AWS with Terraform instead of manual console clicks, so infrastructure can be created, changed and destroyed repeatably from code.<br/><br/>
+      <a href="https://github.com/KYusuf07/roboshop-infra-dev">roboshop-infra-dev</a> · <a href="https://github.com/KYusuf07/docker_instance">docker_instance</a><br/><br/>
       <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
       <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
       <img src="https://img.shields.io/badge/IaC-1f6feb?style=flat-square" />
     </td>
+    <td width="50%" valign="top">
+      <h3>🐳 <a href="https://github.com/KYusuf07/roboshop-docker">Docker</a></h3>
+      <b>Containerization</b><br/><br/>
+      Containerised the Roboshop microservices with Docker: Dockerfiles and images for each service, so every service runs the same on any machine.<br/><br/>
+      <a href="https://github.com/KYusuf07/roboshop-docker">roboshop-docker</a> · <a href="https://github.com/KYusuf07/docker">docker</a><br/><br/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Containers-1f6feb?style=flat-square" />
+    </td>
   </tr>
 </table>
+
+---
+
+## 🔄 &nbsp;Live Repositories & Activity
+
+<sub>This section refreshes itself automatically. New repos, new commits and deleted repos are picked up without any manual editing.</sub>
+
+### 📦 Recently updated repositories
+
+<!--START_SECTION:repos-->
+<!--END_SECTION:repos-->
+
+### 🔨 Latest commits
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 ---
 
