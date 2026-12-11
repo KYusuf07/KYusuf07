@@ -3,19 +3,29 @@ name: GitHub-Profile-Summary-Cards
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "profile-summary-card-output/**"
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0,30 * * * *"   # every 30 minutes (:00 and :30)
+  repository_dispatch:
+    types: [update-cards]    # instant refresh from other repos (optional)
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-main        # runs that commit to main wait for each other
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate
+    name: generate cards
     steps:
       - uses: actions/checkout@v4
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
