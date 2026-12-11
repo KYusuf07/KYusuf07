@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/-DevOps_%2F_Cloud_Roles-a3e635?style=flat-square" />
+<img src="https://img.shields.io/badge/-DevOps%2C_Cloud_%26_SRE-a3e635?style=flat-square" />
 <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white&labelColor=30363d" />
 <img src="https://img.shields.io/badge/Location-India-ff9933?style=flat-square&labelColor=30363d" />
 <img src="https://komarev.com/ghpvc/?username=KYusuf07&label=Profile%20Views&color=2ea44f&style=flat-square" />
@@ -26,13 +26,13 @@
   <tr>
     <td valign="top">
       <h2>Hi, I'm Yusuf 👋</h2>
-      <p><b>DevOps, SRE &amp; Cloud Engineer</b></p>
+      <p><b>DevOps, Cloud &amp; SRE</b></p>
       <p>
         ⚙️ &nbsp;Automating infrastructure &amp; deployments<br/>
         ☁️ &nbsp;Working with AWS, Kubernetes, Docker &amp; Terraform<br/>
         📈 &nbsp;Monitoring &amp; APM: Dynatrace, Grafana, Prometheus<br/>
         🧪 &nbsp;Lifelong learner, turning manual work into code<br/>
-        🚀 &nbsp;Open to DevOps / Cloud Engineer roles
+        🚀 &nbsp;Open to DevOps / Cloud / SRE roles
       </p>
     </td>
   </tr>
@@ -48,13 +48,13 @@
 
 ## About Me
 
-DevOps, SRE and Cloud engineer who designs and automates **repeatable infrastructure and application deployments on Linux and AWS**, with a strong background in **enterprise application servers, monitoring and APM, API platforms and ITSM processes**. I replace manual server setup with **scripted, idempotent automation** using Shell, Ansible and Terraform, and I containerise and deploy multi-tier and microservice applications end to end.
+DevOps, Cloud and SRE engineer who designs and automates **repeatable infrastructure and application deployments on Linux and AWS**, with a strong background in **enterprise application servers, monitoring and APM, API platforms and ITSM processes**. I replace manual server setup with **scripted, idempotent automation** using Shell, Ansible and Terraform, and I containerise and deploy multi-tier and microservice applications end to end.
 
 > 🎯 **My goal:** fewer manual steps, consistent environments, faster and safer releases.
 
 <table width="100%">
   <tr>
-    <td width="25%"><b>🧭 Role</b></td><td width="25%">DevOps · SRE · Cloud</td>
+    <td width="25%"><b>🧭 Role</b></td><td width="25%">DevOps · Cloud · SRE</td>
     <td width="25%"><b>☁️ Cloud</b></td><td width="25%">AWS</td>
   </tr>
   <tr>
@@ -180,30 +180,11 @@ flowchart LR
 ### At a Glance
 
 <!--START_SECTION:summary-->
-| 📦 Repositories | 💻 Languages | 📄 Files analysed | 🕒 Last push | ⭐ Top language |
-|:-:|:-:|:-:|:-:|:-:|
-| **23** | **15** | **909** | `2026-12-10` · [k8s-resources](https://github.com/KYusuf07/k8s-resources) | **SQL (97%)** |
 <!--END_SECTION:summary-->
 
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
-| Language | Share | Usage | Files |
-|:--|:--|--:|--:|
-| **SQL** | `███████████████████░` | 97.5% | 2 |
-| **JavaScript** | `█░░░░░░░░░░░░░░░░░░░` | 0.9% | 13 |
-| **Shell** | `█░░░░░░░░░░░░░░░░░░░` | 0.5% | 573 |
-| **CSS** | `█░░░░░░░░░░░░░░░░░░░` | 0.5% | 8 |
-| **HCL (Terraform)** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 133 |
-| **YAML** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 102 |
-| **JSON** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 6 |
-| **HTML** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 5 |
-| **Jinja** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 23 |
-| **Java** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 11 |
-| **Python** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 3 |
-| **Dockerfile** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 21 |
-| **Go** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 1 |
-| **XML** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 2 |
 <!--END_SECTION:languages-->
 
 <sub>Counted from every file in my public repositories, so YAML, JSON, Dockerfiles and Terraform are included.</sub>
@@ -211,33 +192,11 @@ flowchart LR
 ### Repositories
 
 <!--START_SECTION:repos-->
-| Repository | Description | Stack | Last push |
-|:--|:--|:--|:--:|
-| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-10` |
-| [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | HCL (Terraform) | `2026-12-10` |
-| [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | SQL | `2026-12-10` |
-| [**docker**](https://github.com/KYusuf07/docker) | — | CSS · JavaScript · HTML | `2026-12-05` |
-| [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | YAML · Jinja | `2026-12-03` |
-| [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | — | HCL (Terraform) | `2026-12-02` |
-| [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | — | HCL (Terraform) · Shell | `2026-11-30` |
-| [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | — | HCL (Terraform) | `2026-11-20` |
-| [**terraform-aws-sg**](https://github.com/KYusuf07/terraform-aws-sg) | — | HCL (Terraform) | `2026-11-20` |
-| [**vpc**](https://github.com/KYusuf07/vpc) | — | HCL (Terraform) | `2026-11-17` |
 <!--END_SECTION:repos-->
 
 ### Latest Commits
 
 <!--START_SECTION:activity-->
-| Date | Repository | Commit | Message |
-|:--:|:--|:--:|:--|
-| `2026-12-10` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`f12e4bc`](https://github.com/KYusuf07/k8s-resources/commit/f12e4bc678e28192304363228ec6f990aacd30f7) | k8s |
-| `2026-12-10` | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | [`bf6e385`](https://github.com/KYusuf07/docker_instance/commit/bf6e3853d00ebb3419485c2a75ecd19cdc9e0b9a) | docker |
-| `2026-12-10` | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | [`2ecb854`](https://github.com/KYusuf07/roboshop-docker/commit/2ecb854b80897ca47f8a12f7863e064701e1f4ee) | AIOps |
-| `2026-12-05` | [**docker**](https://github.com/KYusuf07/docker) | [`55bfb21`](https://github.com/KYusuf07/docker/commit/55bfb217a7bd386572d3db9328d6fbb93b7a6380) | AIOps |
-| `2026-12-03` | [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | [`46dcb37`](https://github.com/KYusuf07/roboshop-ansible-v3/commit/46dcb3777b7dddc5e2daa5ebaa764cee214f69fe) | AIOps |
-| `2026-12-02` | [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | [`f814ac2`](https://github.com/KYusuf07/roboshop-infra-dev/commit/f814ac2e73c72526da16ca470384d8007ad93685) | AIOps |
-| `2026-11-30` | [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | [`8b3ccbb`](https://github.com/KYusuf07/terraform-roboshop-component/commit/8b3ccbb802396a61446c2f8dbd2e09df9e9f49f7) | AIOps |
-| `2026-11-20` | [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | [`2b1ea39`](https://github.com/KYusuf07/terraform-aws-vpc/commit/2b1ea3960bf260bbc7ffc9086a1f6d21126a162f) | terraform |
 <!--END_SECTION:activity-->
 
 ---
@@ -280,7 +239,7 @@ flowchart LR
 
 ## Let's Connect
 
-Open to **DevOps / SRE / Cloud Engineer roles**, project collaborations and technical discussions on automation, infrastructure and deployment practices.
+Open to **DevOps / Cloud / SRE roles**, project collaborations and technical discussions on automation, infrastructure and deployment practices.
 
 <div align="center">
 
