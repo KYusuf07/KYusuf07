@@ -87,7 +87,7 @@ def language_svg(ranked, grand, files, n_repos):
     """Animated, self-contained SVG card: bars grow in, then a light sweep loops."""
     width, row_h, top = 820, 34, 96
     height = top + len(ranked) * row_h + 22
-    track_x, track_w = 200, 430
+    track_x, track_w = 200, 500
     top_pct = ranked[0][1] * 100 / grand
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Languages and file types">',
@@ -113,7 +113,6 @@ def language_svg(ranked, grand, files, n_repos):
             f'<rect class="bar" x="{track_x}" y="{y + 9}" width="{bw:.1f}" height="12" rx="6" fill="url(#g{i})" style="animation-delay:{d + 0.15}s"/>'
             f'<g clip-path="url(#c{i})"><rect x="{track_x - 90}" y="{y + 9}" width="90" height="12" fill="url(#shine)">'
             f'<animate attributeName="x" from="{track_x - 90}" to="{track_x + bw:.1f}" dur="3.2s" begin="{d + 1.6}s" repeatCount="indefinite"/></rect></g>'
-            f'<text x="{track_x + track_w + 18}" y="{y + 20}" class="pct">{pct:.1f}%</text>'
             f'<text x="{width - 24}" y="{y + 20}" class="files" text-anchor="end">{files[lang]} files</text>'
             "</g>"
         )
