@@ -253,7 +253,7 @@ flowchart LR
 <!--START_SECTION:activity-->
 | Date | Repository | Commit | Message |
 |:--:|:--|:--:|:--|
-| `2026-12-12` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`8dcc931`](https://github.com/KYusuf07/k8s-resources/commit/8dcc931a28f8d0050e78e739a652a67b4f997935) | AIOps |
+| `2026-12-12` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`a99fedd`](https://github.com/KYusuf07/k8s-resources/commit/a99fedd0f4b6c940206dcb1045d411a3ff9822d3) | AIOps |
 | `2026-12-12` | [**eks-workstation**](https://github.com/KYusuf07/eks-workstation) | [`a19c778`](https://github.com/KYusuf07/eks-workstation/commit/a19c778e43e0141f90b33b5d2b98d20cdb443ffd) | AIOps |
 | `2026-12-10` | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | [`bf6e385`](https://github.com/KYusuf07/docker_instance/commit/bf6e3853d00ebb3419485c2a75ecd19cdc9e0b9a) | docker |
 | `2026-12-10` | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | [`2ecb854`](https://github.com/KYusuf07/roboshop-docker/commit/2ecb854b80897ca47f8a12f7863e064701e1f4ee) | AIOps |
