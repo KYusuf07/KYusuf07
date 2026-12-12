@@ -191,7 +191,7 @@ flowchart LR
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
-<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=adc22085" alt="Languages and file types" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=18d103c1" alt="Languages and file types" width="100%" /></p>
 
 <details>
 <summary>View as a table</summary>
