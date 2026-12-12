@@ -20,6 +20,7 @@ MAX_REPOS = 10      # rows in the repository table
 MAX_COMMITS = 8     # rows in the latest-commits table
 MAX_LANGS = 14      # rows in the language table
 BAR_WIDTH = 20
+MAX_FILE_BYTES = 20_000   # one file counts for at most 20 KB (stops huge data dumps skewing the mix)
 
 # File extension -> language. Counts YAML, JSON, Dockerfiles, etc., which
 # GitHub's own language card ignores.
@@ -104,7 +105,7 @@ def analyse(repo):
             continue
         lang = language_of(item["path"])
         if lang:
-            size[lang] += item.get("size", 0) or 1
+            size[lang] += min(item.get("size", 0) or 1, MAX_FILE_BYTES)
             files[lang] += 1
     return size, files
 
@@ -177,7 +178,7 @@ def main():
         for lang, b in ranked:
             pct = b * 100 / grand
             filled = max(1, round(pct / 100 * BAR_WIDTH))
-            bar = "█" * filled + "░" * (BAR_WIDTH - filled)
+            bar = "▰" * filled + "▱" * (BAR_WIDTH - filled)
             rows.append(f"| **{lang}** | `{bar}` | {pct:.1f}% | {tot_files[lang]} |")
         languages_block = "\n".join(rows)
         top_lang = f"{ranked[0][0]} ({ranked[0][1] * 100 / grand:.0f}%)"
