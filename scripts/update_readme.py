@@ -9,7 +9,7 @@ Every number is derived from the same per-repository data, so a repository's
 description, language mix and latest commit always belong together.
 Uses only the Python standard library.
 """
-import json, os, re, sys, urllib.request, urllib.error
+import hashlib, json, os, re, sys, urllib.request, urllib.error
 from collections import defaultdict
 
 USER = os.environ.get("GH_USER", "KYusuf07")
@@ -46,6 +46,78 @@ SKIP_FILES = ("package-lock.json", "yarn.lock", ".terraform.lock.hcl", "composer
 
 
 # ----------------------------------------------------------------- helpers
+COLORS = {
+    "Shell": "#89e051", "JavaScript": "#f1e05a", "TypeScript": "#3178c6", "CSS": "#9b6bff",
+    "HCL (Terraform)": "#844fba", "YAML": "#e5534b", "JSON": "#f0a030", "HTML": "#e34c26",
+    "SQL": "#e38c00", "Jinja": "#c8453a", "Java": "#b07219", "Python": "#3572a5",
+    "Dockerfile": "#2496ed", "Go": "#00add8", "XML": "#2f8fd8", "Groovy": "#4298b8",
+    "Makefile": "#6ea02d", "TOML": "#b5532b", "INI": "#9aa7b2",
+}
+
+
+def _esc(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def _lighten(hexcolor, k=0.2):
+    h = hexcolor.lstrip("#")
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    r, g, b = (int(c + (255 - c) * k) for c in (r, g, b))
+    return f"#{r:02x}{g:02x}{b:02x}"
+
+
+def language_svg(ranked, grand, files, n_repos):
+    """Animated, self-contained SVG card: bars grow in, then a light sweep loops."""
+    width, row_h, top = 820, 34, 96
+    height = top + len(ranked) * row_h + 22
+    track_x, track_w = 200, 430
+    top_pct = ranked[0][1] * 100 / grand
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Languages and file types">',
+        "<defs>",
+        '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>',
+        '<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a3e635"/><stop offset="1" stop-color="#58a6ff"/></linearGradient>',
+        '<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>',
+    ]
+    rows = []
+    for i, (lang, nbytes) in enumerate(ranked):
+        color = COLORS.get(lang, "#8b949e")
+        out.append(f'<linearGradient id="g{i}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{color}"/><stop offset="1" stop-color="{_lighten(color)}"/></linearGradient>')
+        pct = nbytes * 100 / grand
+        bw = max(8.0, track_w * pct / top_pct)
+        y = top + i * row_h
+        d = round(0.15 + i * 0.12, 2)
+        out.append(f'<clipPath id="c{i}"><rect x="{track_x}" y="{y + 9}" width="{bw:.1f}" height="12" rx="6"/></clipPath>')
+        rows.append(
+            f'<g class="row" style="animation-delay:{d}s">'
+            f'<circle cx="26" cy="{y + 15}" r="5" fill="{color}"/>'
+            f'<text x="42" y="{y + 20}" class="lang">{_esc(lang)}</text>'
+            f'<rect x="{track_x}" y="{y + 9}" width="{track_w}" height="12" rx="6" fill="#21262d"/>'
+            f'<rect class="bar" x="{track_x}" y="{y + 9}" width="{bw:.1f}" height="12" rx="6" fill="url(#g{i})" style="animation-delay:{d + 0.15}s"/>'
+            f'<g clip-path="url(#c{i})"><rect x="{track_x - 90}" y="{y + 9}" width="90" height="12" fill="url(#shine)">'
+            f'<animate attributeName="x" from="{track_x - 90}" to="{track_x + bw:.1f}" dur="3.2s" begin="{d + 1.6}s" repeatCount="indefinite"/></rect></g>'
+            f'<text x="{track_x + track_w + 18}" y="{y + 20}" class="pct">{pct:.1f}%</text>'
+            f'<text x="{width - 24}" y="{y + 20}" class="files" text-anchor="end">{files[lang]} files</text>'
+            "</g>"
+        )
+    out.append("<style>")
+    out.append("text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}")
+    out.append(".title{font-size:19px;font-weight:700;fill:#f0f6fc}.sub{font-size:12px;fill:#8b949e}")
+    out.append(".lang{font-size:14px;font-weight:600;fill:#e6edf3}.pct{font-size:13px;font-weight:700;fill:#f0f6fc}.files{font-size:12px;fill:#8b949e}")
+    out.append(".row{opacity:0;animation:rise .6s ease-out forwards}")
+    out.append("@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}")
+    out.append(".bar{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:grow 1.1s cubic-bezier(.2,.8,.2,1) forwards}")
+    out.append("@keyframes grow{to{transform:scaleX(1)}}")
+    out.append("</style></defs>")
+    out.append(f'<rect width="{width}" height="{height}" rx="14" fill="url(#bg)" stroke="#30363d"/>')
+    out.append('<text x="24" y="38" class="title">Languages &amp; File Types</text>')
+    out.append(f'<text x="24" y="58" class="sub">{len(ranked)} languages  ·  {sum(files.values())} files  ·  {n_repos} repositories  ·  updated automatically</text>')
+    out.append('<rect x="24" y="70" width="772" height="2" rx="1" fill="url(#line)" opacity="0.8"/>')
+    out.extend(rows)
+    out.append("</svg>")
+    return "\n".join(out)
+
+
 def api(path):
     headers = {
         "Accept": "application/vnd.github+json",
@@ -180,7 +252,18 @@ def main():
             filled = max(1, round(pct / 100 * BAR_WIDTH))
             bar = "▰" * filled + "▱" * (BAR_WIDTH - filled)
             rows.append(f"| **{lang}** | `{bar}` | {pct:.1f}% | {tot_files[lang]} |")
-        languages_block = "\n".join(rows)
+        table_md = "\n".join(rows)
+        svg = language_svg(ranked, grand, tot_files, len(repos))
+        assets = os.path.join(os.path.dirname(os.path.abspath(README)), "assets")
+        os.makedirs(assets, exist_ok=True)
+        with open(os.path.join(assets, "languages.svg"), "w", encoding="utf-8") as f:
+            f.write(svg)
+        ver = hashlib.md5(svg.encode()).hexdigest()[:8]
+        raw = f"https://raw.githubusercontent.com/{USER}/{USER}/main/assets/languages.svg?v={ver}"
+        languages_block = (
+            f'<p align="center"><img src="{raw}" alt="Languages and file types" width="100%" /></p>\n\n'
+            f"<details>\n<summary>View as a table</summary>\n\n{table_md}\n\n</details>"
+        )
         top_lang = f"{ranked[0][0]} ({ranked[0][1] * 100 / grand:.0f}%)"
     else:
         languages_block, top_lang = "_No language data yet._", "—"
