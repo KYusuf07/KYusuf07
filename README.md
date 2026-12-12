@@ -191,6 +191,11 @@ flowchart LR
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
+<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=8420162c" alt="Languages and file types" width="100%" /></p>
+
+<details>
+<summary>View as a table</summary>
+
 | Language | Share | Usage | Files |
 |:--|:--|--:|--:|
 | **Shell** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` | 36.9% | 573 |
@@ -207,6 +212,8 @@ flowchart LR
 | **Dockerfile** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.7% | 21 |
 | **Go** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.5% | 1 |
 | **XML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.2% | 2 |
+
+</details>
 <!--END_SECTION:languages-->
 
 <sub>Counted from every file in my public repositories, so YAML, JSON, Dockerfiles and Terraform are included.</sub>
