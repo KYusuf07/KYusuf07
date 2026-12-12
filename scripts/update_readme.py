@@ -18,7 +18,7 @@ README = os.environ.get("README_PATH", "README.md")
 SUMMARY_FILE = os.environ.get("GITHUB_STEP_SUMMARY", "")
 MAX_REPOS = 10      # rows in the repository table
 MAX_COMMITS = 8     # rows in the latest-commits table
-MAX_LANGS = 14      # rows in the language table
+MAX_LANGS = 16      # rows in the language table
 BAR_WIDTH = 20
 MAX_FILE_BYTES = 20_000   # one file counts for at most 20 KB (stops huge data dumps skewing the mix)
 
@@ -39,6 +39,19 @@ EXT = {
     ".go": "Go", ".java": "Java", ".groovy": "Groovy",
     ".xml": "XML", ".toml": "TOML", ".ini": "INI",
     ".dockerfile": "Dockerfile",
+    ".ps1": "PowerShell", ".rb": "Ruby", ".php": "PHP", ".c": "C", ".h": "C",
+    ".cpp": "C++", ".cc": "C++", ".hpp": "C++", ".cs": "C#", ".rs": "Rust",
+    ".kt": "Kotlin", ".swift": "Swift", ".pl": "Perl", ".lua": "Lua", ".r": "R",
+    ".scala": "Scala", ".vue": "Vue", ".sass": "CSS", ".less": "CSS",
+    ".md": "Markdown", ".rst": "Markdown",
+    ".conf": "Config", ".cfg": "Config", ".properties": "Config", ".env": "Config",
+    ".service": "Config", ".repo": "Config",
+}
+# Binary / generated files that are never counted as "code"
+BINARY = {
+    ".png", ".jpg", ".jpeg", ".gif", ".svg", ".ico", ".webp", ".avif", ".bmp", ".woff", ".woff2",
+    ".ttf", ".otf", ".eot", ".pdf", ".zip", ".gz", ".tar", ".tgz", ".jar", ".war", ".ear", ".class",
+    ".exe", ".dll", ".so", ".bin", ".mp3", ".mp4", ".mov", ".lock", ".log", ".map", ".pyc",
 }
 NAMES = {"dockerfile": "Dockerfile", "jenkinsfile": "Groovy", "makefile": "Makefile"}
 SKIP_DIRS = ("node_modules/", ".git/", "vendor/", "dist/", "build/", ".terraform/", "site-packages/")
@@ -52,6 +65,10 @@ COLORS = {
     "SQL": "#e38c00", "Jinja": "#c8453a", "Java": "#b07219", "Python": "#3572a5",
     "Dockerfile": "#2496ed", "Go": "#00add8", "XML": "#2f8fd8", "Groovy": "#4298b8",
     "Makefile": "#6ea02d", "TOML": "#b5532b", "INI": "#9aa7b2",
+    "PowerShell": "#5391fe", "Ruby": "#cc342d", "PHP": "#8892bf", "C": "#a8b0b8", "C++": "#f34b7d",
+    "C#": "#178600", "Rust": "#dea584", "Kotlin": "#a97bff", "Swift": "#f05138", "Perl": "#39a0c4",
+    "Lua": "#5c6bc0", "R": "#198ce7", "Scala": "#dc322f", "Vue": "#41b883",
+    "Markdown": "#58a6ff", "Config": "#8b949e", "Other": "#6e7681",
 }
 
 
@@ -160,8 +177,17 @@ def language_of(path):
         return None
     if name in NAMES:
         return NAMES[name]
+    if ".min." in name:
+        return None
     dot = name.rfind(".")
-    return EXT.get(name[dot:]) if dot != -1 else None
+    if dot in (-1, 0):
+        return None            # no extension (LICENSE etc.) or a plain dotfile
+    ext = name[dot:]
+    if ext in EXT:
+        return EXT[ext]
+    if ext in BINARY:
+        return None
+    return "Other"             # any other file type still shows up automatically
 
 
 def analyse(repo):
