@@ -185,33 +185,35 @@ flowchart LR
 <!--START_SECTION:summary-->
 | 📦 Repositories | 💻 Languages | 📄 Files analysed | 🕒 Last push | ⭐ Top language |
 |:-:|:-:|:-:|:-:|:-:|
-| **23** | **15** | **909** | `2026-12-10` · [k8s-resources](https://github.com/KYusuf07/k8s-resources) | **Shell (37%)** |
+| **23** | **18** | **970** | `2026-12-10` · [k8s-resources](https://github.com/KYusuf07/k8s-resources) | **Shell (33%)** |
 <!--END_SECTION:summary-->
 
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
-<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=8420162c" alt="Languages and file types" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=adc22085" alt="Languages and file types" width="100%" /></p>
 
 <details>
 <summary>View as a table</summary>
 
 | Language | Share | Usage | Files |
 |:--|:--|--:|--:|
-| **Shell** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` | 36.9% | 573 |
-| **JavaScript** | `▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 15.8% | 13 |
-| **CSS** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 11.7% | 8 |
-| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.1% | 133 |
-| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.2% | 102 |
-| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 4.4% | 6 |
-| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.8% | 5 |
-| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 2.1% | 2 |
-| **Jinja** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.6% | 23 |
-| **Java** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.6% | 11 |
-| **Python** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.3% | 3 |
-| **Dockerfile** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.7% | 21 |
-| **Go** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.5% | 1 |
-| **XML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.2% | 2 |
+| **Shell** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` | 33.4% | 573 |
+| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.4% | 11 |
+| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.1% | 133 |
+| **Markdown** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.6% | 20 |
+| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.3% | 102 |
+| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.8% | 36 |
+| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.7% | 6 |
+| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 4.0% | 6 |
+| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.4% | 5 |
+| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.9% | 2 |
+| **Other** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.8% | 9 |
+| **Jinja** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.5% | 23 |
+| **Java** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.4% | 11 |
+| **Python** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.1% | 3 |
+| **Dockerfile** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.6% | 21 |
+| **Go** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.4% | 1 |
 
 </details>
 <!--END_SECTION:languages-->
@@ -224,10 +226,10 @@ flowchart LR
 | Repository | Description | Stack | Last push |
 |:--|:--|:--|:--:|
 | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-10` |
-| [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | HCL (Terraform) | `2026-12-10` |
+| [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | Other · HCL (Terraform) | `2026-12-10` |
 | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | JavaScript · SQL · CSS | `2026-12-10` |
 | [**docker**](https://github.com/KYusuf07/docker) | — | JavaScript · CSS · HTML | `2026-12-05` |
-| [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | YAML · Jinja | `2026-12-03` |
+| [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | YAML · Jinja · Config | `2026-12-03` |
 | [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | — | HCL (Terraform) | `2026-12-02` |
 | [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | — | HCL (Terraform) · Shell | `2026-11-30` |
 | [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | — | HCL (Terraform) | `2026-11-20` |
