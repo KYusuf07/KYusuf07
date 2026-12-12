@@ -185,7 +185,7 @@ flowchart LR
 <!--START_SECTION:summary-->
 | 📦 Repositories | 💻 Languages | 📄 Files analysed | 🕒 Last push | ⭐ Top language |
 |:-:|:-:|:-:|:-:|:-:|
-| **23** | **15** | **909** | `2026-12-10` · [k8s-resources](https://github.com/KYusuf07/k8s-resources) | **SQL (97%)** |
+| **23** | **15** | **909** | `2026-12-10` · [k8s-resources](https://github.com/KYusuf07/k8s-resources) | **Shell (37%)** |
 <!--END_SECTION:summary-->
 
 ### Languages & File Types
@@ -193,20 +193,20 @@ flowchart LR
 <!--START_SECTION:languages-->
 | Language | Share | Usage | Files |
 |:--|:--|--:|--:|
-| **SQL** | `███████████████████░` | 97.5% | 2 |
-| **JavaScript** | `█░░░░░░░░░░░░░░░░░░░` | 0.9% | 13 |
-| **Shell** | `█░░░░░░░░░░░░░░░░░░░` | 0.5% | 573 |
-| **CSS** | `█░░░░░░░░░░░░░░░░░░░` | 0.5% | 8 |
-| **HCL (Terraform)** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 133 |
-| **YAML** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 102 |
-| **JSON** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 6 |
-| **HTML** | `█░░░░░░░░░░░░░░░░░░░` | 0.1% | 5 |
-| **Jinja** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 23 |
-| **Java** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 11 |
-| **Python** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 3 |
-| **Dockerfile** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 21 |
-| **Go** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 1 |
-| **XML** | `█░░░░░░░░░░░░░░░░░░░` | 0.0% | 2 |
+| **Shell** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` | 36.9% | 573 |
+| **JavaScript** | `▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 15.8% | 13 |
+| **CSS** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 11.7% | 8 |
+| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.1% | 133 |
+| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.2% | 102 |
+| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 4.4% | 6 |
+| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.8% | 5 |
+| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 2.1% | 2 |
+| **Jinja** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.6% | 23 |
+| **Java** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.6% | 11 |
+| **Python** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.3% | 3 |
+| **Dockerfile** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.7% | 21 |
+| **Go** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.5% | 1 |
+| **XML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.2% | 2 |
 <!--END_SECTION:languages-->
 
 <sub>Counted from every file in my public repositories, so YAML, JSON, Dockerfiles and Terraform are included.</sub>
@@ -218,8 +218,8 @@ flowchart LR
 |:--|:--|:--|:--:|
 | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-10` |
 | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | HCL (Terraform) | `2026-12-10` |
-| [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | SQL | `2026-12-10` |
-| [**docker**](https://github.com/KYusuf07/docker) | — | CSS · JavaScript · HTML | `2026-12-05` |
+| [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | JavaScript · SQL · CSS | `2026-12-10` |
+| [**docker**](https://github.com/KYusuf07/docker) | — | JavaScript · CSS · HTML | `2026-12-05` |
 | [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | YAML · Jinja | `2026-12-03` |
 | [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | — | HCL (Terraform) | `2026-12-02` |
 | [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | — | HCL (Terraform) · Shell | `2026-11-30` |
