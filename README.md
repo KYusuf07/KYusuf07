@@ -172,6 +172,17 @@ flowchart LR
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>☸️ <a href="https://github.com/KYusuf07/k8s-resources">Kubernetes Resources</a></h3>
+      <b>Container Orchestration</b><br/><br/>
+      Kubernetes manifests and resources for running containerised applications: deploying, exposing and managing workloads declaratively in a cluster.<br/><br/>
+      <a href="https://github.com/KYusuf07/k8s-resources">k8s-resources</a><br/><br/>
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" />
+    </td>
+  </tr>
 </table>
 
 ---
@@ -183,39 +194,11 @@ flowchart LR
 ### At a Glance
 
 <!--START_SECTION:summary-->
-| 📦 Repositories | 💻 Languages | 📄 Files analysed | 🕒 Last push | ⭐ Top language |
-|:-:|:-:|:-:|:-:|:-:|
-| **23** | **18** | **970** | `2026-12-10` · [k8s-resources](https://github.com/KYusuf07/k8s-resources) | **Shell (33%)** |
 <!--END_SECTION:summary-->
 
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
-<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=18d103c1" alt="Languages and file types" width="100%" /></p>
-
-<details>
-<summary>View as a table</summary>
-
-| Language | Share | Usage | Files |
-|:--|:--|--:|--:|
-| **Shell** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` | 33.4% | 573 |
-| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.4% | 11 |
-| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.1% | 133 |
-| **Markdown** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.6% | 20 |
-| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.3% | 102 |
-| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.8% | 36 |
-| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.7% | 6 |
-| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 4.0% | 6 |
-| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.4% | 5 |
-| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.9% | 2 |
-| **Other** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.8% | 9 |
-| **Jinja** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.5% | 23 |
-| **Java** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.4% | 11 |
-| **Python** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.1% | 3 |
-| **Dockerfile** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.6% | 21 |
-| **Go** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.4% | 1 |
-
-</details>
 <!--END_SECTION:languages-->
 
 <sub>Counted from every file in my public repositories, so YAML, JSON, Dockerfiles and Terraform are included.</sub>
@@ -223,33 +206,11 @@ flowchart LR
 ### Repositories
 
 <!--START_SECTION:repos-->
-| Repository | Description | Stack | Last push |
-|:--|:--|:--|:--:|
-| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-10` |
-| [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | Other · HCL (Terraform) | `2026-12-10` |
-| [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | JavaScript · SQL · CSS | `2026-12-10` |
-| [**docker**](https://github.com/KYusuf07/docker) | — | JavaScript · CSS · HTML | `2026-12-05` |
-| [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | YAML · Jinja · Config | `2026-12-03` |
-| [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | — | HCL (Terraform) | `2026-12-02` |
-| [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | — | HCL (Terraform) · Shell | `2026-11-30` |
-| [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | — | HCL (Terraform) | `2026-11-20` |
-| [**terraform-aws-sg**](https://github.com/KYusuf07/terraform-aws-sg) | — | HCL (Terraform) | `2026-11-20` |
-| [**vpc**](https://github.com/KYusuf07/vpc) | — | HCL (Terraform) | `2026-11-17` |
 <!--END_SECTION:repos-->
 
 ### Latest Commits
 
 <!--START_SECTION:activity-->
-| Date | Repository | Commit | Message |
-|:--:|:--|:--:|:--|
-| `2026-12-10` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`f12e4bc`](https://github.com/KYusuf07/k8s-resources/commit/f12e4bc678e28192304363228ec6f990aacd30f7) | k8s |
-| `2026-12-10` | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | [`bf6e385`](https://github.com/KYusuf07/docker_instance/commit/bf6e3853d00ebb3419485c2a75ecd19cdc9e0b9a) | docker |
-| `2026-12-10` | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | [`2ecb854`](https://github.com/KYusuf07/roboshop-docker/commit/2ecb854b80897ca47f8a12f7863e064701e1f4ee) | AIOps |
-| `2026-12-05` | [**docker**](https://github.com/KYusuf07/docker) | [`55bfb21`](https://github.com/KYusuf07/docker/commit/55bfb217a7bd386572d3db9328d6fbb93b7a6380) | AIOps |
-| `2026-12-03` | [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | [`46dcb37`](https://github.com/KYusuf07/roboshop-ansible-v3/commit/46dcb3777b7dddc5e2daa5ebaa764cee214f69fe) | AIOps |
-| `2026-12-02` | [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | [`f814ac2`](https://github.com/KYusuf07/roboshop-infra-dev/commit/f814ac2e73c72526da16ca470384d8007ad93685) | AIOps |
-| `2026-11-30` | [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | [`8b3ccbb`](https://github.com/KYusuf07/terraform-roboshop-component/commit/8b3ccbb802396a61446c2f8dbd2e09df9e9f49f7) | AIOps |
-| `2026-11-20` | [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | [`2b1ea39`](https://github.com/KYusuf07/terraform-aws-vpc/commit/2b1ea3960bf260bbc7ffc9086a1f6d21126a162f) | terraform |
 <!--END_SECTION:activity-->
 
 ---
