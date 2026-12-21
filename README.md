@@ -196,26 +196,26 @@ flowchart LR
 <!--START_SECTION:summary-->
 | 📦 Repositories | 💻 Languages | 📄 Files analysed | 🕒 Last push | ⭐ Top language |
 |:-:|:-:|:-:|:-:|:-:|
-| **25** | **18** | **1007** | `2026-12-14` · [k8s-roboshop](https://github.com/KYusuf07/k8s-roboshop) | **Shell (33%)** |
+| **25** | **18** | **1009** | `2026-12-21` · [k8s-roboshop](https://github.com/KYusuf07/k8s-roboshop) | **Shell (33%)** |
 <!--END_SECTION:summary-->
 
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
-<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=439e546f" alt="Languages and file types" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=ce9e96e9" alt="Languages and file types" width="100%" /></p>
 
 <details>
 <summary>View as a table</summary>
 
 | Language | Share | Usage | Files |
 |:--|:--|--:|--:|
-| **Shell** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` | 32.7% | 574 |
-| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.2% | 11 |
-| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.7% | 130 |
-| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.4% | 139 |
+| **Shell** | `▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱` | 32.5% | 574 |
+| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.3% | 132 |
+| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.1% | 11 |
+| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.3% | 139 |
 | **Markdown** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.4% | 20 |
-| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.7% | 36 |
-| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.6% | 6 |
+| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.6% | 36 |
+| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.5% | 6 |
 | **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.9% | 6 |
 | **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.3% | 5 |
 | **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.9% | 2 |
@@ -236,8 +236,8 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Stack | Last push |
 |:--|:--|:--|:--:|
-| [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | — | YAML | `2026-12-14` |
-| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-12` |
+| [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | — | YAML | `2026-12-21` |
+| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-21` |
 | [**eks-workstation**](https://github.com/KYusuf07/eks-workstation) | — | HCL (Terraform) · Shell | `2026-12-12` |
 | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | Other · HCL (Terraform) | `2026-12-10` |
 | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | JavaScript · SQL · CSS | `2026-12-10` |
@@ -253,8 +253,8 @@ flowchart LR
 <!--START_SECTION:activity-->
 | Date | Repository | Commit | Message |
 |:--:|:--|:--:|:--|
-| `2026-12-14` | [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | [`2a43ee0`](https://github.com/KYusuf07/k8s-roboshop/commit/2a43ee0ca3d9d2cd054afb4649ce10002bf68851) | AIOps |
-| `2026-12-12` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`a99fedd`](https://github.com/KYusuf07/k8s-resources/commit/a99fedd0f4b6c940206dcb1045d411a3ff9822d3) | AIOps |
+| `2026-12-21` | [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | [`1013892`](https://github.com/KYusuf07/k8s-roboshop/commit/101389201ae64cde1308827f1d719606372edd4a) | AIOps |
+| `2026-12-21` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`e0914b4`](https://github.com/KYusuf07/k8s-resources/commit/e0914b4bed6df87809c536450ebd4c7cf3f3c07c) | AIOps |
 | `2026-12-12` | [**eks-workstation**](https://github.com/KYusuf07/eks-workstation) | [`a19c778`](https://github.com/KYusuf07/eks-workstation/commit/a19c778e43e0141f90b33b5d2b98d20cdb443ffd) | AIOps |
 | `2026-12-10` | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | [`bf6e385`](https://github.com/KYusuf07/docker_instance/commit/bf6e3853d00ebb3419485c2a75ecd19cdc9e0b9a) | docker |
 | `2026-12-10` | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | [`2ecb854`](https://github.com/KYusuf07/roboshop-docker/commit/2ecb854b80897ca47f8a12f7863e064701e1f4ee) | AIOps |
