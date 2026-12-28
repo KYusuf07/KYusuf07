@@ -196,30 +196,30 @@ flowchart LR
 <!--START_SECTION:summary-->
 | 📦 Repositories | 💻 Languages | 📄 Files analysed | 🕒 Last push | ⭐ Top language |
 |:-:|:-:|:-:|:-:|:-:|
-| **25** | **18** | **1013** | `2026-12-22` · [k8s-resources](https://github.com/KYusuf07/k8s-resources) | **Shell (32%)** |
+| **26** | **18** | **1032** | `2026-12-28` · [k8s-roboshop-v2](https://github.com/KYusuf07/k8s-roboshop-v2) | **Shell (32%)** |
 <!--END_SECTION:summary-->
 
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
-<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=43043713" alt="Languages and file types" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=5040b0a9" alt="Languages and file types" width="100%" /></p>
 
 <details>
 <summary>View as a table</summary>
 
 | Language | Share | Usage | Files |
 |:--|:--|--:|--:|
-| **Shell** | `▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 32.5% | 574 |
-| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.4% | 136 |
-| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.1% | 11 |
-| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.3% | 139 |
-| **Markdown** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.4% | 20 |
-| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.6% | 36 |
-| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.5% | 6 |
-| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.9% | 6 |
-| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.3% | 5 |
-| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.9% | 2 |
-| **Other** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.8% | 11 |
+| **Shell** | `▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 31.8% | 574 |
+| **YAML** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 12.2% | 154 |
+| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.9% | 11 |
+| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.1% | 139 |
+| **Markdown** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.2% | 21 |
+| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.5% | 36 |
+| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.4% | 6 |
+| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.8% | 6 |
+| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.2% | 5 |
+| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.8% | 2 |
+| **Other** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.7% | 11 |
 | **Jinja** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.4% | 23 |
 | **Java** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.4% | 11 |
 | **Python** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.1% | 3 |
@@ -236,7 +236,8 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Stack | Last push |
 |:--|:--|:--|:--:|
-| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-22` |
+| [**k8s-roboshop-v2**](https://github.com/KYusuf07/k8s-roboshop-v2) | — | YAML | `2026-12-28` |
+| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-28` |
 | [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | — | YAML | `2026-12-21` |
 | [**eks-workstation**](https://github.com/KYusuf07/eks-workstation) | — | HCL (Terraform) · Shell | `2026-12-12` |
 | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | Other · HCL (Terraform) | `2026-12-10` |
@@ -245,7 +246,6 @@ flowchart LR
 | [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | YAML · Jinja · Config | `2026-12-03` |
 | [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | — | HCL (Terraform) | `2026-12-02` |
 | [**terraform-roboshop-component**](https://github.com/KYusuf07/terraform-roboshop-component) | — | HCL (Terraform) · Shell | `2026-11-30` |
-| [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | — | HCL (Terraform) | `2026-11-20` |
 <!--END_SECTION:repos-->
 
 ### Latest Commits
@@ -253,14 +253,14 @@ flowchart LR
 <!--START_SECTION:activity-->
 | Date | Repository | Commit | Message |
 |:--:|:--|:--:|:--|
-| `2026-12-22` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`9ba556a`](https://github.com/KYusuf07/k8s-resources/commit/9ba556ad385376563b65c4eba61826bf64b4f7d3) | AIOps |
+| `2026-12-28` | [**k8s-roboshop-v2**](https://github.com/KYusuf07/k8s-roboshop-v2) | [`caf9736`](https://github.com/KYusuf07/k8s-roboshop-v2/commit/caf9736b2da80a32c0601f9fb8c10104967ad30c) | AIOps |
+| `2026-12-28` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`d202167`](https://github.com/KYusuf07/k8s-resources/commit/d2021674aca32bc84fd7b07fc7161ac9ac26a4ab) | AIOps |
 | `2026-12-21` | [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | [`1013892`](https://github.com/KYusuf07/k8s-roboshop/commit/101389201ae64cde1308827f1d719606372edd4a) | AIOps |
 | `2026-12-12` | [**eks-workstation**](https://github.com/KYusuf07/eks-workstation) | [`a19c778`](https://github.com/KYusuf07/eks-workstation/commit/a19c778e43e0141f90b33b5d2b98d20cdb443ffd) | AIOps |
 | `2026-12-10` | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | [`bf6e385`](https://github.com/KYusuf07/docker_instance/commit/bf6e3853d00ebb3419485c2a75ecd19cdc9e0b9a) | docker |
 | `2026-12-10` | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | [`2ecb854`](https://github.com/KYusuf07/roboshop-docker/commit/2ecb854b80897ca47f8a12f7863e064701e1f4ee) | AIOps |
 | `2026-12-05` | [**docker**](https://github.com/KYusuf07/docker) | [`55bfb21`](https://github.com/KYusuf07/docker/commit/55bfb217a7bd386572d3db9328d6fbb93b7a6380) | AIOps |
 | `2026-12-03` | [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | [`46dcb37`](https://github.com/KYusuf07/roboshop-ansible-v3/commit/46dcb3777b7dddc5e2daa5ebaa764cee214f69fe) | AIOps |
-| `2026-12-02` | [**roboshop-infra-dev**](https://github.com/KYusuf07/roboshop-infra-dev) | [`f814ac2`](https://github.com/KYusuf07/roboshop-infra-dev/commit/f814ac2e73c72526da16ca470384d8007ad93685) | AIOps |
 <!--END_SECTION:activity-->
 
 ---
