@@ -196,35 +196,35 @@ flowchart LR
 <!--START_SECTION:summary-->
 | 📦 Repositories | 💻 Languages | 📄 Files analysed | 🕒 Last push | ⭐ Top language |
 |:-:|:-:|:-:|:-:|:-:|
-| **28** | **18** | **1058** | `2026-12-30` · [roboshop-helm](https://github.com/KYusuf07/roboshop-helm) | **Shell (31%)** |
+| **38** | **18** | **1190** | `2026-12-31` · [vpc](https://github.com/KYusuf07/vpc) | **Shell (28%)** |
 <!--END_SECTION:summary-->
 
 ### Languages & File Types
 
 <!--START_SECTION:languages-->
-<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=fec01f24" alt="Languages and file types" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/KYusuf07/KYusuf07/main/assets/languages.svg?v=ccb4f56c" alt="Languages and file types" width="100%" /></p>
 
 <details>
 <summary>View as a table</summary>
 
 | Language | Share | Usage | Files |
 |:--|:--|--:|--:|
-| **Shell** | `▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 30.9% | 574 |
-| **YAML** | `▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 12.8% | 177 |
-| **Markdown** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.9% | 24 |
-| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 9.6% | 11 |
-| **HCL (Terraform)** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.9% | 139 |
-| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.3% | 36 |
-| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 6.2% | 6 |
-| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.7% | 6 |
-| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 3.1% | 5 |
-| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.8% | 2 |
-| **Other** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.7% | 11 |
-| **Jinja** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.3% | 23 |
-| **Java** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.3% | 11 |
-| **Python** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.1% | 3 |
-| **Dockerfile** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.5% | 21 |
-| **Go** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.4% | 1 |
+| **Shell** | `▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 28.0% | 579 |
+| **YAML** | `▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 14.7% | 219 |
+| **HCL (Terraform)** | `▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 12.7% | 209 |
+| **Markdown** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 10.6% | 30 |
+| **JavaScript** | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 8.5% | 11 |
+| **Config** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 5.6% | 36 |
+| **CSS** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 5.5% | 6 |
+| **JSON** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 4.0% | 8 |
+| **HTML** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 2.8% | 5 |
+| **Other** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.7% | 14 |
+| **SQL** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.6% | 2 |
+| **Jinja** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.2% | 23 |
+| **Java** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 1.2% | 11 |
+| **Python** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.9% | 3 |
+| **Dockerfile** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.5% | 25 |
+| **Go** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | 0.3% | 1 |
 
 </details>
 <!--END_SECTION:languages-->
@@ -236,16 +236,16 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Stack | Last push |
 |:--|:--|:--|:--:|
-| [**roboshop-helm**](https://github.com/KYusuf07/roboshop-helm) | — | Markdown · YAML | `2026-12-30` |
-| [**helm**](https://github.com/KYusuf07/helm) | — | YAML | `2026-12-30` |
-| [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | — | YAML | `2026-12-28` |
-| [**k8s-roboshop-v2**](https://github.com/KYusuf07/k8s-roboshop-v2) | — | YAML | `2026-12-28` |
-| [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | — | YAML | `2026-12-21` |
-| [**eks-workstation**](https://github.com/KYusuf07/eks-workstation) | — | HCL (Terraform) · Shell | `2026-12-12` |
-| [**docker_instance**](https://github.com/KYusuf07/docker_instance) | — | Other · HCL (Terraform) | `2026-12-10` |
-| [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | — | JavaScript · SQL · CSS | `2026-12-10` |
-| [**docker**](https://github.com/KYusuf07/docker) | — | JavaScript · CSS · HTML | `2026-12-05` |
-| [**roboshop-ansible-v3**](https://github.com/KYusuf07/roboshop-ansible-v3) | — | YAML · Jinja · Config | `2026-12-03` |
+| [**vpc**](https://github.com/KYusuf07/vpc) | — | HCL (Terraform) | `2026-12-31` |
+| [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | — | HCL (Terraform) | `2026-12-31` |
+| [**student**](https://github.com/KYusuf07/student) | — | YAML · Shell | `2026-12-31` |
+| [**roboshop-infra-eks-dev**](https://github.com/KYusuf07/roboshop-infra-eks-dev) | — | HCL (Terraform) · Markdown · JSON | `2026-12-31` |
+| [**roboshop-ec2-test**](https://github.com/KYusuf07/roboshop-ec2-test) | — | HCL (Terraform) | `2026-12-31` |
+| [**k8s-rbac**](https://github.com/KYusuf07/k8s-rbac) | — | YAML · Shell | `2026-12-31` |
+| [**k8s-network**](https://github.com/KYusuf07/k8s-network) | — | YAML | `2026-12-31` |
+| [**k8s-init**](https://github.com/KYusuf07/k8s-init) | — | YAML | `2026-12-31` |
+| [**k8s-ingress**](https://github.com/KYusuf07/k8s-ingress) | — | YAML · Dockerfile | `2026-12-31` |
+| [**k8s-ha**](https://github.com/KYusuf07/k8s-ha) | — | YAML | `2026-12-31` |
 <!--END_SECTION:repos-->
 
 ### Latest Commits
@@ -253,14 +253,14 @@ flowchart LR
 <!--START_SECTION:activity-->
 | Date | Repository | Commit | Message |
 |:--:|:--|:--:|:--|
-| `2026-12-30` | [**roboshop-helm**](https://github.com/KYusuf07/roboshop-helm) | [`f0e1e6b`](https://github.com/KYusuf07/roboshop-helm/commit/f0e1e6b2a632b1af51b7ae42fa8d85630eaf6811) | AIOps |
-| `2026-12-30` | [**helm**](https://github.com/KYusuf07/helm) | [`ba30c42`](https://github.com/KYusuf07/helm/commit/ba30c42a16dc91873d23986b4d6891354a1541d3) | AIOps |
-| `2026-12-28` | [**k8s-resources**](https://github.com/KYusuf07/k8s-resources) | [`a133c10`](https://github.com/KYusuf07/k8s-resources/commit/a133c10afcb29120ab824cb6b12e8dac5e30fef2) | AIOps |
-| `2026-12-28` | [**k8s-roboshop-v2**](https://github.com/KYusuf07/k8s-roboshop-v2) | [`caf9736`](https://github.com/KYusuf07/k8s-roboshop-v2/commit/caf9736b2da80a32c0601f9fb8c10104967ad30c) | AIOps |
-| `2026-12-21` | [**k8s-roboshop**](https://github.com/KYusuf07/k8s-roboshop) | [`1013892`](https://github.com/KYusuf07/k8s-roboshop/commit/101389201ae64cde1308827f1d719606372edd4a) | AIOps |
-| `2026-12-12` | [**eks-workstation**](https://github.com/KYusuf07/eks-workstation) | [`a19c778`](https://github.com/KYusuf07/eks-workstation/commit/a19c778e43e0141f90b33b5d2b98d20cdb443ffd) | AIOps |
-| `2026-12-10` | [**docker_instance**](https://github.com/KYusuf07/docker_instance) | [`bf6e385`](https://github.com/KYusuf07/docker_instance/commit/bf6e3853d00ebb3419485c2a75ecd19cdc9e0b9a) | docker |
-| `2026-12-10` | [**roboshop-docker**](https://github.com/KYusuf07/roboshop-docker) | [`2ecb854`](https://github.com/KYusuf07/roboshop-docker/commit/2ecb854b80897ca47f8a12f7863e064701e1f4ee) | AIOps |
+| `2026-12-31` | [**vpc**](https://github.com/KYusuf07/vpc) | [`4b1e1ec`](https://github.com/KYusuf07/vpc/commit/4b1e1ec1237afd9d10bef27984c1872f6f6cf21d) | Initial commit |
+| `2026-12-31` | [**terraform-aws-vpc**](https://github.com/KYusuf07/terraform-aws-vpc) | [`e80d762`](https://github.com/KYusuf07/terraform-aws-vpc/commit/e80d762440389e9fd7d2a843fbecc22a06c5ab26) | Initial commit |
+| `2026-12-31` | [**student**](https://github.com/KYusuf07/student) | [`ab4c8b9`](https://github.com/KYusuf07/student/commit/ab4c8b9f4d9b6048ddda6407bbfb453af81c363b) | Initial commit |
+| `2026-12-31` | [**roboshop-infra-eks-dev**](https://github.com/KYusuf07/roboshop-infra-eks-dev) | [`0937afa`](https://github.com/KYusuf07/roboshop-infra-eks-dev/commit/0937afa7e9a88af363ba70ef9ed96e9e4af8446f) | Initial commit |
+| `2026-12-31` | [**roboshop-ec2-test**](https://github.com/KYusuf07/roboshop-ec2-test) | [`e9e34f5`](https://github.com/KYusuf07/roboshop-ec2-test/commit/e9e34f5136dac5370ad016fb91a3f4bcacf2e292) | Initial commit |
+| `2026-12-31` | [**k8s-rbac**](https://github.com/KYusuf07/k8s-rbac) | [`85ce8eb`](https://github.com/KYusuf07/k8s-rbac/commit/85ce8eb5e1decde566179791b7f7346e33c58858) | Initial commit |
+| `2026-12-31` | [**k8s-network**](https://github.com/KYusuf07/k8s-network) | [`4606597`](https://github.com/KYusuf07/k8s-network/commit/4606597c9ebbb2f5fc003978a098c767d426eb3e) | Initial commit |
+| `2026-12-31` | [**k8s-init**](https://github.com/KYusuf07/k8s-init) | [`65df837`](https://github.com/KYusuf07/k8s-init/commit/65df837eff6adbe9644d7b1eaaf0b55b9092bb11) | Initial commit |
 <!--END_SECTION:activity-->
 
 ---
